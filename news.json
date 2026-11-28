@@ -1,6 +1,132 @@
 {
-  "generated": "2026-11-28T10:39:53Z",
+  "generated": "2026-11-28T18:33:17Z",
   "items": [
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "US civil rights group challenges ICE subpoenas as attack on speech",
+      "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
+      "ts": 1795890442000,
+      "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b1730892cd-1795888944.jpg?resize=1920%2C1289"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
+      "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
+      "ts": 1795889170000,
+      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b099b977652-1795791767.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Argentina's bid to stop Falklands oil drilling rejected",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+      "ts": 1795888865000,
+      "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+      "ts": 1795887959000,
+      "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/28/0_college-board-attack.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Dozens reported killed in series of Myanmar air attacks",
+      "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
+      "ts": 1795886968000,
+      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b0154c98b-1795883348.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
+      "summary": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
+      "ts": 1795885664000,
+      "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-10-20T103009Z_407031796_UP1EMAK0T68VG_RTRMADP_3_CRICKET-ODI-PAK-ENG-1795882391.jpg?resize=1553%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
+      "summary": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
+      "ts": 1795885547000,
+      "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26332557160737-1795884104.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
+      "summary": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
+      "ts": 1795885258000,
+      "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/GettyImages-2307259382-1795886446.jpg?resize=1200%2C675"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+      "ts": 1795884800000,
+      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
+      "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
+      "ts": 1795884181000,
+      "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=1800%2C906"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
+      "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
+      "ts": 1795881548000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795881537.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+      "ts": 1795879969000,
+      "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/malware.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+      "ts": 1795875001000,
+      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+      "ts": 1795865734000,
+      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
+    },
     {
       "source": "BBC World",
       "cat": "geo",
@@ -8,79 +134,7 @@
       "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
       "ts": 1795862098000,
       "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b215/live/7a8dcfc0-eacf-11f1-b107-c5fb3c6f82eb.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Seven students killed and nearly 100 injured in explosion in Afghanistan, official says",
-      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "ts": 1795860877000,
-      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb14/live/1c031d10-eb16-11f1-90b9-a9d17de9c0bd.png"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Several students killed in blast beside Afghan school",
-      "summary": "At least six students have been killed and 97 injured in an explosion beside a middle school in Asadabad, Afghanistan.",
-      "ts": 1795860326000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/several-students-killed-in-blast-beside-afghan-school?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Hurriyat_Radio_Pashto_-______________________________________________________________________UdX8dZ.mp4.00_00_01_02.Still001-1795860302.jpg?resize=1200%2C630"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Kenyan starvation cult leader found guilty over deaths of 123 followers",
-      "summary": "Paul Mackenzie was convicted of manslaughter over the deaths of 123 followers.",
-      "ts": 1795859951000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/28-11-sv-kenya-cult-leader-paul-mackenzie?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795859745.jpg?resize=1620%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Gaza’s chess players survive a genocide and rebuild a community",
-      "summary": "Gaza's chess players are returning to the sport after three years of genocide.",
-      "ts": 1795858905000,
-      "link": "https://www.aljazeera.com/features/2026/11/28/gazas-chess-players-survive-a-genocide-and-rebuild-a-community?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/%D8%B4%D8%B7%D8%B1%D9%86%D8%AC-%D8%B3%D8%AA%D9%84%D9%8A%D9%85%D8%AA-1795850701.jpg?resize=1200%2C630"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Yemen government forces hit Houthi positions as UN warns of hunger crisis",
-      "summary": "About 1.8 million people face emergency levels of hunger in government-held areas, according to the UN.",
-      "ts": 1795858515000,
-      "link": "https://www.aljazeera.com/news/2026/11/28/yemen-governmen-forces-hit-houthi-positions-as-un-warns-of-hunger-crisis?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-26T161010Z_1023982243_RC2OVOATOQZJ_RTRMADP_3_IRAN-CRISIS-YEMEN-AFTERMATH-1795854548.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Spain faces political shift as far right gains ground",
-      "summary": "Spain faces political shift as far right gains ground",
-      "ts": 1795856042000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/spain-faces-political-shift-as-far-right-gains-ground?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795856034.jpg?resize=1539%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "What can we learn from successful peace deals? | Episode 2",
-      "summary": "Top conflict negotiators who brokered historic peace deals reveal the secrets to ending intractable wars.",
-      "ts": 1795854600000,
-      "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/11/28/what-can-we-learn-from-successful-peace-deals-episode-2?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795822318.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Sudanese launch clean-up drive as rubbish overwhelms Khartoum’s streets",
-      "summary": "In litter-strewn Khartoum, disease and rubble threaten health.",
-      "ts": 1795854243000,
-      "link": "https://www.aljazeera.com/news/2026/11/28/sudanese-launch-clean-up-drive-as-garbage-overwhelms-khartoum-streets?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20260812__C4GH963__v1__MidRes__SudanConflictDroneKhartoum-1793611389.jpg?resize=1200%2C630"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f48/live/c26c94a0-eb21-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "source": "The Hacker News",
@@ -90,15 +144,6 @@
       "ts": 1795853291000,
       "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "UN’s Albanese leaves Costa Rica airport after constitutional court verdict",
-      "summary": "Albanese leaves the Costa Rican airport where she has been held after the court orders her to be released from the premises.",
-      "ts": 1795853118000,
-      "link": "https://www.aljazeera.com/news/2026/11/28/uns-albanese-leaves-costa-rica-airport-after-constitutional-court-verdict?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0a91b9-1795854777.jpg?resize=1920%2C1440"
     },
     {
       "source": "BBC World",
@@ -143,15 +188,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-      "summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government.",
-      "ts": 1795839225000,
-      "link": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3aaf/live/e29d41d0-ead0-11f1-b97f-cdd549897b30.jpg"
-    },
-    {
       "source": "RNZ World",
       "cat": "geo",
       "title": "The British are in a sex slump – is this the case for New Zealand?",
@@ -167,15 +203,6 @@
       "summary": "Jaecoo owner Chery tries to make up lost ground after coming late to EV revolution",
       "ts": 1795827607000,
       "link": "https://www.ft.com/content/f83dd2dc-f51e-4151-9139-cf1918eb9d0a?syn-25a6b1a6=1"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-      "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
-      "ts": 1795827415000,
-      "link": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6398/live/0d6eb230-5b6c-11f1-a914-b7de1b16af02.jpg"
     },
     {
       "source": "Financial Times",
@@ -237,15 +264,6 @@
       "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-      "summary": "Ukraine's president voices frustration with US and says it is not pushing Russia hard enough in peace talks to end the war.",
-      "ts": 1795802440000,
-      "link": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fdee/live/21e805d0-ea60-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "Unpatched Cacti zero-day with public PoC gives remote code execution",
@@ -300,15 +318,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png"
     },
     {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Microsoft removes WSUS server role in Windows Server 2028",
-      "summary": "Microsoft will remove the WSUS server role from Windows Server 2028, the next major release of its server operating system. [...]",
-      "ts": 1795778316000,
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-removes-wsus-server-role-in-windows-server-2028/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/Windows-Server.jpg"
-    },
-    {
       "source": "The Hacker News",
       "cat": "cyber",
       "title": "How to Keep Your Security Picture Current When Attackers Move at AI Speed",
@@ -316,15 +325,6 @@
       "ts": 1795775538000,
       "link": "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEivjmF6SycZfBA1Red5jxgerBNr4pe7i8jIwZyZkF20Kxvw__-2oD3cO1hKSCGGQRqncukvouxIx-6KBQdRf5jz9eXb80yFmNyTo2sOsmW2TEXS4irdH7uPvWfZh66zxIa9h0RixfLZtaKO3rSo_riHT9hfbyBGC1m_Y0_FWRu_M0EADEFFZmXFB_NG72Q/s1600/anecdotes.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Drupal warns of new site takeover flaw exploited in attacks",
-      "summary": "The Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites. [...]",
-      "ts": 1795774215000,
-      "link": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/Drupal_headpic.jpg"
     },
     {
       "source": "The Hacker News",
@@ -370,15 +370,6 @@
       "ts": 1795735617000,
       "link": "https://www.rnz.co.nz/news/world/2809117/sydney-airport-incident-involving-qantas-and-air-nz-planes-under-investigation",
       "image": "https://media.rnztools.nz/rnz/image/upload/s--3vC6C2vo--/t_tohu-badge-facebook/f_auto/q_auto/4M8J4BL_image_crop_124938"
-    },
-    {
-      "source": "RNZ World",
-      "cat": "geo",
-      "title": "I stopped waiting for Mr Right and had the baby I wanted",
-      "summary": "For many years, Jane Biggin felt the pressure to find a partner before it was too late.",
-      "ts": 1795726498000,
-      "link": "https://www.rnz.co.nz/life/relationships/family/the-path-to-solo-motherhood-was-filled-with-fear-and-loss-but-i-ve-never-been-happier",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--K333M6_V--/t_tohu-badge-facebook/f_auto/q_auto/4JEIO7K_jane3_avif"
     },
     {
       "source": "The Hacker News",
@@ -737,42 +728,6 @@
       "ts": 1795037743000,
       "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png"
-    },
-    {
-      "source": "Google DeepMind",
-      "cat": "ai",
-      "title": "Genie 4 is now available",
-      "summary": "",
-      "ts": 1795025622000,
-      "link": "https://deepmind.google/blog/genie-4-is-now-available/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/resized_ProjectGenie_Thumbnail_v02.width-1300.png"
-    },
-    {
-      "source": "Google AI",
-      "cat": "ai",
-      "title": "The Gemini app is now available on lower-memory Android devices.",
-      "summary": "The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
-      "ts": 1795021200000,
-      "link": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp"
-    },
-    {
-      "source": "MIT Technology Review",
-      "cat": "ai",
-      "title": "The AI Hype Index: AI is everywhere",
-      "summary": "Like a nasty rash, AI seems to spread everywhere. Google crams AI Overviews down your throat even though it costs the company billions of dollars in lost ad revenue. Leave your apartment, and you might pass two people heaving an AI-powered humanoid robot up the stairs to clean someone’s rooms. Go to the supermarket, an",
-      "ts": 1795012964000,
-      "link": "https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/11-Hype-thumb2.jpg?resize=1200,600"
-    },
-    {
-      "source": "NVIDIA",
-      "cat": "ai",
-      "title": "NVIDIA RTX Spark Compact Desktops Out Now",
-      "summary": "New NVIDIA RTX Spark compact desktops from ASUS, Dell and MSI are available today, bringing local AI agents, image and video generation, and model fine-tuning to a dedicated Windows PC. With up to 128GB of unified memory and NVIDIA’s AI software stack, these systems provide room for larger local models alongside RTX-ac",
-      "ts": 1795010431000,
-      "link": "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now/",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nv-blog-1280x680-2-1.jpg"
     }
   ]
 }
