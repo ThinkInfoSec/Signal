@@ -1,77 +1,146 @@
 {
-  "generated": "2026-11-29T00:00:03Z",
+  "generated": "2026-11-29T07:13:55Z",
   "items": [
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Neo-Nazi organisation marches through Sweden’s capital",
-      "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
-      "ts": 1795909031000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-23.25.30-1795908925.png?resize=1200%2C675"
+      "title": "Journalism is quietly stifled across Latin America",
+      "summary": "Journalists face not just brutal violence but also growing political and economic pressure that silences them.",
+      "ts": 1795934466000,
+      "link": "https://www.aljazeera.com/opinions/2026/11/29/journalism-is-quietly-stifled-across-latin-america?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2025-02-10T194114Z_1523036779_RC2QRCAB83EZ_RTRMADP_3_ECUADOR-ELECTION-1795934111.jpg?resize=1920%2C1440"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
-      "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
-      "ts": 1795906341000,
-      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b4d4facb5-1795902799.jpg?resize=1920%2C1440"
+      "title": "Swiss vote on easing arms export rules amid debate over neutrality",
+      "summary": "Opponents say amendments to existing law could increase risk of Swiss-made weapons being used in conflicts.",
+      "ts": 1795931052000,
+      "link": "https://www.aljazeera.com/news/2026/11/29/swiss-vote-on-easing-arms-export-rules-amid-debate-over-neutrality?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-19T083816Z_883065645_RC2DQOAMHBV4_RTRMADP_3_SWISS-POLITICS-1795927746.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Financial Times",
+      "cat": "ai",
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices",
+      "ts": 1795928468000,
+      "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Financial Times",
+      "cat": "ai",
+      "title": "Businesses are embracing AI — the UK hopes its economy will feel the benefit",
+      "summary": "Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival",
+      "ts": 1795928411000,
+      "link": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1"
+    },
+    {
+      "source": "Financial Times",
+      "cat": "ai",
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+      "ts": 1795928411000,
+      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
-      "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
-      "ts": 1795903283000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795903272.jpg?resize=1920%2C1080&quality=80"
+      "title": "Spain votes as far right eyes first government role in half a century",
+      "summary": "Socialist PM seeks new term, but polls suggest victory for conservative party, which needs far-right party to govern.",
+      "ts": 1795927830000,
+      "link": "https://www.aljazeera.com/news/2026/11/29/spain-votes-as-far-right-eyes-first-government-role-in-half-a-century?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b7ca30c78-1795914915.jpg?resize=1920%2C1440"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
-      "summary": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
-      "ts": 1795903222000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-21.55.48-1795903043.png?resize=1200%2C675"
+      "title": "Eight European countries call on Palestinian Authority to hold elections",
+      "summary": "The joint statement urges a vote in the first quarter of 2027, earlier than the September date set by Mahmoud Abbas.",
+      "ts": 1795927210000,
+      "link": "https://www.aljazeera.com/news/2026/11/29/eight-european-countries-call-on-palestinian-authority-to-hold-elections?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b9f4b-1795923787.jpg?resize=1920%2C1440"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
-      "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
-      "ts": 1795901647000,
-      "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b319c-1795895708.jpg?resize=1920%2C1440"
+      "title": "China insists on ‘reunification’ after Taiwan governing party’s poll gains",
+      "summary": "Taipei responds by urging Beijing to take a pragmatic approach to the election results and engage in dialogue.",
+      "ts": 1795925646000,
+      "link": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/03/2025-10-23T080131Z_465742535_RC2KFHA1JXEN_RTRMADP_3_TAIWAN-KINMEN-1773891800.jpg?resize=1920%2C1365"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+      "ts": 1795925573000,
+      "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/db77/live/eabc95a0-eb98-11f1-bdd0-e527ae0222ff.jpg"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Will Spain vote in the right wing for the first time in 50 years?",
-      "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
-      "ts": 1795898854000,
-      "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795896388.jpg?resize=1920%2C1080&quality=80"
+      "title": "Domestic abuse survivors find strength through boxing",
+      "summary": "Domestic abuse survivors turn to boxing to help them heal after trauma and rebuild the confidence they lost.",
+      "ts": 1795922983000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/domestic-abuse-survivors-find-strength-through-boxing?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795922940.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Afghan school rocked by deadly blast",
-      "summary": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
-      "ts": 1795898484000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795898477.jpg?resize=1920%2C1080&quality=80"
+      "title": "Netanyahu proposes rotational govt as he fights for survival",
+      "summary": "A proposal from Israel’s caretaker prime minister Netanyahu to share Israel’s premiership with Gadi Eisenkot.",
+      "ts": 1795921633000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/netanyahu-proposes-rotational-govt-as-he-fights-for-survival?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-29-at-03.02.58-1795921477.png?resize=1200%2C675"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
-      "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
-      "ts": 1795893430000,
-      "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b1f8f13bac-1795891087.jpg?resize=1920%2C1440"
+      "title": "Zelenskyy rejects Trump’s deal that ‘makes Ukraine pay for war’",
+      "summary": "Ukrainian President Volodymyr Zelenskyy he will not accept a US-mediated deal that makes Ukraine pay for Russia’s war.",
+      "ts": 1795921428000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/zelenskyy-rejects-trumps-deal-that-makes-ukraine-pay-for?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b95e2-1795921378.jpg?resize=1200%2C675"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Google halts 'illegal construction' of Belgian AI data centre",
+      "summary": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+      "ts": 1795919285000,
+      "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9724/live/16d95450-eb87-11f1-931d-d5519b9b6f5c.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+      "ts": 1795918651000,
+      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+      "ts": 1795907695000,
+      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+      "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+      "ts": 1795895656000,
+      "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d67/live/78face10-eb5b-11f1-9cf7-135cfa88f02c.jpg"
     },
     {
       "source": "BBC World",
@@ -112,24 +181,6 @@
     {
       "source": "BBC World",
       "cat": "geo",
-      "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-      "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-      "ts": 1795875001000,
-      "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bd9/live/19b5f490-eb1d-11f1-8743-3f686b14075c.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-      "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-      "ts": 1795865734000,
-      "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea05/live/8d3ca800-eb36-11f1-9c9c-710a05f9c274.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
       "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
       "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
       "ts": 1795862098000,
@@ -144,15 +195,6 @@
       "ts": 1795853291000,
       "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-      "summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-      "ts": 1795851074000,
-      "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/297c/live/0c5c0a20-eafd-11f1-83de-2b6b9d423090.jpg"
     },
     {
       "source": "Financial Times",
@@ -177,15 +219,6 @@
       "summary": "The technology could unleash much greater competition. But users are wary of giving away too much",
       "ts": 1795842014000,
       "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-      "ts": 1795839556000,
-      "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faea/live/b54be270-eadc-11f1-81da-2ff518b71d00.jpg"
     },
     {
       "source": "RNZ World",
@@ -213,23 +246,6 @@
       "link": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-      "summary": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-      "ts": 1795816553000,
-      "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1bb1/live/dd63ff10-ea99-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "source": "Financial Times",
-      "cat": "ai",
-      "title": "US tech stocks rise in latest market swing",
-      "summary": "All-powerful AI trade has been eclipsed by wild moves in a market struggling to price future earnings",
-      "ts": 1795810089000,
-      "link": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "pCloud confirms password manager hack after suspicious login alerts",
@@ -246,22 +262,6 @@
       "ts": 1795805862000,
       "link": "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/bostonscientific.jpg"
-    },
-    {
-      "source": "Financial Times",
-      "cat": "ai",
-      "title": "AI and the decryption nightmare",
-      "summary": "New breakthroughs call for faster upgrades to security, not panic",
-      "ts": 1795803507000,
-      "link": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "cat": "ai",
-      "title": "Can AI crack encryption?",
-      "summary": "New models’ advancing capabilities raise concerns over the risks of data leaks in banking and commerce",
-      "ts": 1795803411000,
-      "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1"
     },
     {
       "source": "BleepingComputer",
