@@ -1,50 +1,104 @@
 {
-  "generated": "2026-11-29T16:24:37Z",
+  "generated": "2026-11-29T22:52:38Z",
   "items": [
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Canadian FM: We’re entering this new world in a position of strength",
-      "summary": "Canada's finance minister says his country is building bridges abroad, as US trade war drags on",
-      "ts": 1795968293000,
-      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/11/29/canadian-fm-were-entering-this-new-world-in-a-position-of-strength?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795968275.jpg?resize=1920%2C1080&quality=80"
+      "title": "Bukele threatens Haitian gang members if they do not surrender",
+      "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or 'what comes next won't be pretty'.",
+      "ts": 1795990701000,
+      "link": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0c8927e929d-1795983655.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+      "ts": 1795987549000,
+      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Israeli settlers assault Spanish journalist as troops stand by",
-      "summary": "Video published by Telecinco shows a reporter pushed into a wall by a settler in Jericho as Israeli soldiers look on.",
-      "ts": 1795967932000,
-      "link": "https://www.aljazeera.com/news/2026/11/29/israeli-settlers-assault-spanish-journalist-as-troops-stand-by?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0c3d65-1795964261.jpg?resize=1920%2C1440"
+      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
+      "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
+      "ts": 1795986863000,
+      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0bf17d29dc2-1795944829.jpg?resize=1920%2C1440"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Why is India’s main opposition party protesting against Meta?",
-      "summary": "Congress party accuses social media giant of censoring content, Meta says it is following India's IT laws.",
-      "ts": 1795967159000,
-      "link": "https://www.aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-28T124701Z_1065592491_RC2XWOACTQEH_RTRMADP_3_INDIA-PROTEST-META-1795958488.jpg?resize=1920%2C1440"
+      "title": "Egypt football fans pay tribute to victims of road tragedy",
+      "summary": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
+      "ts": 1795986800000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795986771.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Harry Styles fan injured after falling from balcony at concert",
+      "summary": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+      "ts": 1795986057000,
+      "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "MotoGP champion Marc Marquez bows out with second-place finish at Valencia",
-      "summary": "Trackhouse's Raul Fernandez won the season-ending Valencia GP on an all-Spanish podium ahead of Ducati's champ Marquez.",
-      "ts": 1795966430000,
-      "link": "https://www.aljazeera.com/sports/2026/11/29/motogp-champion-marc-marquez-bows-out-with-second-place-finish-at-valencia?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261129__D8YF3G6__v1__HighRes__MotoPrixEspMotogp-1795964702.jpg?resize=1920%2C1440"
+      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
+      "summary": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
+      "ts": 1795985732000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795985711.jpg?resize=1200%2C675"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Argentina loses bid to stop Falkland oil drilling",
-      "summary": "An international tribunal has refused Argentina’s request to stop a US-Israeli oil drilling project.",
-      "ts": 1795966213000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795966202.jpg?resize=1920%2C1080&quality=80"
+      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
+      "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
+      "ts": 1795983467000,
+      "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/14164043-1788908160.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
+      "summary": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
+      "ts": 1795983384000,
+      "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae3e169a30c-1793319273.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Is AIPAC losing power in the US?",
+      "summary": "Marc Lamont Hill speaks to Eli Clifton about AIPAC's diminishing power in US elections.",
+      "ts": 1795982400000,
+      "link": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979581.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+      "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
+      "ts": 1795980885000,
+      "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795975104.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
+      "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
+      "ts": 1795973788000,
+      "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b5ba/live/2acf5a20-ec10-11f1-91ad-8d4d8e136525.jpg"
     },
     {
       "source": "BleepingComputer",
@@ -54,33 +108,6 @@
       "ts": 1795965402000,
       "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/newbalance.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
-      "summary": "Armed conflict and gaps in healthcare hamper containment efforts as researchers race to develop vaccines.",
-      "ts": 1795965189000,
-      "link": "https://www.aljazeera.com/news/2026/11/29/ebola-deaths-surpass-6000-in-dr-congos-worst-outbreak?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-29T123229Z_2091107028_RC2CQOA13QL6_RTRMADP_3_HEALTH-EBOLA-CONGO-1795960382_dac1a3-1795965109.jpg?resize=1200%2C630&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Spanish far-right leader tells people to ‘vote without fear’",
-      "summary": "The leader of Spain’s rising far-right Vox Party Santiago Abascal says he hopes voters head to the polls with ‘courage'.",
-      "ts": 1795964245000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/spanish-far-right-leader-tells-people-to-vote-without?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795964234.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "India to increase Lok Sabha seats by 50 percent: What are the implications?",
-      "summary": "The Parliament of India will hold a special session on November 30 to discuss the government's new proposal.",
-      "ts": 1795963718000,
-      "link": "https://www.aljazeera.com/news/2026/11/29/india-to-increase-lok-sabha-seats-by-50-percent-what-are-the-implications?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2023/09/AP23261271471506-1695034986.jpg?resize=1920%2C1440"
     },
     {
       "source": "BBC World",
@@ -119,15 +146,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-      "ts": 1795931065000,
-      "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5618/live/b2de4a80-ebb0-11f1-a700-d9eb05ffaec2.jpg"
-    },
-    {
       "source": "Financial Times",
       "cat": "ai",
       "title": "AI disruption prompts US law firms to delay private equity deals",
@@ -163,15 +181,6 @@
     {
       "source": "BBC World",
       "cat": "geo",
-      "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-      "summary": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
-      "ts": 1795917628000,
-      "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3c6/live/64c3e6a0-ebee-11f1-a13d-afbe46c7013a.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
       "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
       "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
       "ts": 1795907695000,
@@ -186,15 +195,6 @@
       "ts": 1795887959000,
       "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/11/28/0_college-board-attack.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-      "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-      "ts": 1795884800000,
-      "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"
     },
     {
       "source": "BleepingComputer",
@@ -665,42 +665,6 @@
       "ts": 1795198515000,
       "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
       "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/metr2a.jpg?resize=1200,600"
-    },
-    {
-      "source": "NVIDIA",
-      "cat": "ai",
-      "title": "NVIDIA and Microsoft Expand Accelerated Computing From Azure to Windows PCs",
-      "summary": "NVIDIA and Microsoft are extending their full-stack collaboration to help organizations build, customize and deploy intelligent applications — from next-generation infrastructure on Azure to industrial systems and Windows PCs. At Microsoft Ignite, the companies are expanding access to Azure virtual machines powered by ",
-      "ts": 1795118415000,
-      "link": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/nvidia-microsoft.png"
-    },
-    {
-      "source": "Google AI",
-      "cat": "ai",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "summary": "Gemini spark on a space background",
-      "ts": 1795111200000,
-      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Tool_retrieval_hero.max-600x600.format-webp.webp"
-    },
-    {
-      "source": "NVIDIA",
-      "cat": "ai",
-      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
-      "summary": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI models with NVIDIA Omniverse libraries to help carry out that work — building applications for exploring scenarios, invest",
-      "ts": 1795107635000,
-      "link": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/10/Copy-of-nvidia-ov-x-astra-4up-KV-r1-press-4k-r2-scaled.png"
-    },
-    {
-      "source": "Google AI",
-      "cat": "ai",
-      "title": "Walter Isaacson on curiosity and creativity in the AI age.",
-      "summary": "Walter Isaacson joins Google to discuss how history’s greatest innovators inspire creativity and human judgment in the AI age. Watch the episode.",
-      "ts": 1795107600000,
-      "link": "https://blog.google/innovation-and-ai/technology/ai/dialogues-walter-isaacson/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Dialogues.max-600x600.format-webp.webp"
     }
   ]
 }
