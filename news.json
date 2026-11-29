@@ -1,23 +1,77 @@
 {
-  "generated": "2026-11-28T18:33:17Z",
+  "generated": "2026-11-29T00:00:03Z",
   "items": [
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "US civil rights group challenges ICE subpoenas as attack on speech",
-      "summary": "The ACLU lawsuit claims subpoenas violate First Amendment rights by targeting anonymous dissenters of ICE policies.",
-      "ts": 1795890442000,
-      "link": "https://www.aljazeera.com/news/2026/11/28/us-civil-rights-group-challenges-ice-subpoenas-as-attack-on-speech?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b1730892cd-1795888944.jpg?resize=1920%2C1289"
+      "title": "Neo-Nazi organisation marches through Sweden’s capital",
+      "summary": "Active Club, operating under the name of White Boys Stockholm, marched through Stockholm’s inner city.",
+      "ts": 1795909031000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/neo-nazi-organisation-marches-through-swedens-capital?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-23.25.30-1795908925.png?resize=1200%2C675"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Russia and Ukraine strike energy infrastructure, as attacks kill 10",
-      "summary": "Russia-Ukraine attacks have become more regular and hybrid, as the fifth anniversary of invasion approaches.",
-      "ts": 1795889170000,
-      "link": "https://www.aljazeera.com/news/2026/11/28/russia-and-ukraine-strike-energy-infrastructure-as-attacks-kill-10?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b099b977652-1795791767.jpg?resize=1920%2C1440"
+      "title": "El Nino floods hit Peru and Ecuador, forcing rescues and evacuations",
+      "summary": "Floods have killed at least 34 people in Ecuador since August, and forecasters warn heavy rain will continue.",
+      "ts": 1795906341000,
+      "link": "https://www.aljazeera.com/news/2026/11/28/el-nino-floods-hit-peru-and-ecuador-forcing-rescues-and-evacuations?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b4d4facb5-1795902799.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "‘GTA: West Bank Edition’ shows reality of life for Palestinians",
+      "summary": "A satirical skit is mocking National Security Minister Itamar Ben-Gvir playing ‘Grand Theft Auto: West Bank Edition’.",
+      "ts": 1795903283000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/gta-west-bank-edition-shows-reality-of-life-for-palestinians?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795903272.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica saga",
+      "summary": "Francesca Albanese was cheered by supporters waving Palestine flags as she arrived in Mexico.",
+      "ts": 1795903222000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/un-rapporteur-albanese-arrives-in-mexico-after-costa-rica-saga?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-21.55.48-1795903043.png?resize=1200%2C675"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Two people die as hundreds of migrants reach Greek islands in 48 hours",
+      "summary": "Hundreds rescued at sea off islands of Crete and Gavdos in less than 24 hours, according to Greek coastguard figures.",
+      "ts": 1795901647000,
+      "link": "https://www.aljazeera.com/news/2026/11/28/two-people-die-as-hundreds-of-migrants-reach-greek-islands-in-48-hours?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0b319c-1795895708.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Will Spain vote in the right wing for the first time in 50 years?",
+      "summary": "Snap elections held in one of the last bastions of left-wing politics in Europe.",
+      "ts": 1795898854000,
+      "link": "https://www.aljazeera.com/video/inside-story/2026/11/28/will-spain-vote-in-the-right-wing-for-the-first-time-in-50-years?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795896388.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Afghan school rocked by deadly blast",
+      "summary": "At least 10 students killed and 110 injured in blast beside school in Afghanistan’s Kunar.",
+      "ts": 1795898484000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/aje-onl-nf_afghan-school-rocked-by-deadly-blast-281126?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795898477.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Former minister arrested in Paraguay’s latest Ueno Bank failure fallout",
+      "summary": "A former economy minister has been detained, accused of financial crimes linked to Paraguay's collapsed Ueno Bank.",
+      "ts": 1795893430000,
+      "link": "https://www.aljazeera.com/news/2026/11/28/former-minister-arrested-in-paraguays-latest-ueno-bank-failure?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0b1f8f13bac-1795891087.jpg?resize=1920%2C1440"
     },
     {
       "source": "BBC World",
@@ -38,42 +92,6 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/11/28/0_college-board-attack.jpg"
     },
     {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Dozens reported killed in series of Myanmar air attacks",
-      "summary": "A wedding party, school, monastery, market and camp for displaced people were bombed.",
-      "ts": 1795886968000,
-      "link": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0b0154c98b-1795883348.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Pakistan vs Sri Lanka: ACC Men’s Asia Cup Rising Stars 2026 – teams, start time",
-      "summary": "Holders and record three-time winners Pakistan face two-time winners Sri Lanka in the ACC Asia Cup Rising Stars final.",
-      "ts": 1795885664000,
-      "link": "https://www.aljazeera.com/sports/2026/11/28/pakistan-vs-sri-lanka-acc-mens-asia-cup-rising-stars-2026-teams-start?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-10-20T103009Z_407031796_UP1EMAK0T68VG_RTRMADP_3_CRICKET-ODI-PAK-ENG-1795882391.jpg?resize=1553%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Spurs-Lakers: Doncic shoved by fan, security intervenes as wristband tossed",
-      "summary": "Luka Doncic shoved by fan, security intervenes following wristband toss after San Antonio Spurs game with LA Lakers.",
-      "ts": 1795885547000,
-      "link": "https://www.aljazeera.com/sports/2026/11/28/spurs-lakers-doncic-shoved-by-fan-security-intervenes-as-wristband-tossed?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26332557160737-1795884104.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Brentford thrash Manchester United 4-0 as Pochettino has horror home debut",
-      "summary": "Mauricio Pochettino endures a nightmare Old Trafford debut as Brentford leave United in Premier League relegation zone.",
-      "ts": 1795885258000,
-      "link": "https://www.aljazeera.com/sports/2026/11/28/brentford-beat-manchester-united-4-0-as-pochettino-has-horror-home-debut?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/GettyImages-2307259382-1795886446.jpg?resize=1200%2C675"
-    },
-    {
       "source": "BBC World",
       "cat": "geo",
       "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
@@ -81,24 +99,6 @@
       "ts": 1795884800000,
       "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Advertisement urging end of US military aid to Israel dropped by NBC: Reports",
-      "summary": "The IMEU Policy Project told Al Jazeera it had yet to hear from NBC after reports the advertisement would not air again.",
-      "ts": 1795884181000,
-      "link": "https://www.aljazeera.com/news/2026/11/28/advertisement-urging-end-of-us-military-aid-to-israel-dropped-by-nbc-reports?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/Screenshot-2026-11-28-at-10.13.40-AM-1795878996.png?resize=1800%2C906"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Video shows aftermath of deadly air strike at Myanmar wedding venue",
-      "summary": "A rights group says that at least 21 people have been killed after Myanmar’s military struck a wedding venue.",
-      "ts": 1795881548000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/28/video-shows-aftermath-of-deadly-air-strike-at-myanmar-wedding-venue?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795881537.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "source": "BleepingComputer",
@@ -361,15 +361,6 @@
       "ts": 1795737600000,
       "link": "https://huggingface.co/blog/video-trainium3",
       "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg"
-    },
-    {
-      "source": "RNZ World",
-      "cat": "geo",
-      "title": "Sydney Airport incident involving Qantas and Air NZ planes under investigation",
-      "summary": "The Australian Transport Safety Bureau is investigating an incident at Sydney Airport involving Qantas and Air New Zealand aircraft.",
-      "ts": 1795735617000,
-      "link": "https://www.rnz.co.nz/news/world/2809117/sydney-airport-incident-involving-qantas-and-air-nz-planes-under-investigation",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--3vC6C2vo--/t_tohu-badge-facebook/f_auto/q_auto/4M8J4BL_image_crop_124938"
     },
     {
       "source": "The Hacker News",
@@ -719,15 +710,6 @@
       "ts": 1795096812000,
       "link": "https://blogs.nvidia.com/blog/geforce-now-thursday-black-friday-2026/",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/GFN_Thursday_November_19.jpg"
-    },
-    {
-      "source": "Google DeepMind",
-      "cat": "ai",
-      "title": "Introducing Gemini 4 Neon",
-      "summary": "",
-      "ts": 1795037743000,
-      "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-4-neon__blog-header__sm.width-1300.png"
     }
   ]
 }
