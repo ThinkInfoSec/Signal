@@ -241,3 +241,25 @@
     #story { transition-duration: .01s; }
   }
   @media (max-width: 760px) { main { max-width: 100%; } .clock .d, #np .bar { display: none; } }
+
+  /* ---- Touch control bar (phones and tablets; signal.js adds .touch on coarse pointers) ---- */
+  #touchbar { display: none; }
+  .touch #touchbar { display: flex; position: fixed; z-index: 9; left: 50%; bottom: max(14px, env(safe-area-inset-bottom)); transform: translate(-50%, 24px);
+    gap: 2px; padding: 6px; border-radius: 999px; opacity: 0; pointer-events: none; transition: opacity .35s, transform .35s;
+    background: color-mix(in srgb, var(--bg) 78%, transparent); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+    border: 1px solid color-mix(in srgb, var(--ink-faint) 35%, transparent); box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+  .touch #touchbar.on { opacity: 1; transform: translate(-50%, 0); pointer-events: auto; }
+  #touchbar button { display: grid; place-items: center; min-width: 44px; height: 44px; padding: 0 6px; border: 0; border-radius: 999px; background: transparent; color: var(--ink);
+    font: 700 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+  #touchbar button:active { background: color-mix(in srgb, var(--teal) 22%, transparent); }
+  #touchbar button[hidden] { display: none; }
+  #touchbar svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  #touchbar [data-act="play"] { color: var(--magenta); }
+  #touchbar [data-act="play"] .i-play { fill: currentColor; }
+  #touchbar [data-act="play"] .i-pause, #touchbar [data-act="play"][aria-pressed="true"] .i-play { display: none; }
+  #touchbar [data-act="play"][aria-pressed="true"] .i-pause { display: block; }
+  #touchbar [data-act="mute"] .i-x, #touchbar [data-act="mute"][aria-pressed="true"] .i-wave { display: none; }
+  #touchbar [data-act="mute"][aria-pressed="true"] .i-x { display: block; }
+  #touchbar [data-act="filter"] { color: var(--teal-ink); min-width: 58px; }
+  .touch .keyhint { display: none; }
+  @media (max-width: 380px) { #touchbar button { min-width: 38px; } }

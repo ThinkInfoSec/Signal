@@ -647,7 +647,7 @@ async function playMusic() {
 function pauseMusic() {
   music.on = false; music.busy = false;
   decks.forEach((d) => { if (!d.paused) ramp(d, 0, 1000, easeOut, () => d.pause()); });
-  $("np").classList.add("idle"); $("cc").textContent = "Paused · press space to play";
+  $("np").classList.add("idle"); $("cc").textContent = document.documentElement.classList.contains("touch") ? "Paused · tap play" : "Paused · press space to play";
 }
 function toggleMute() { music.muted = !music.muted; decks.forEach((d) => { d.muted = music.muted; }); }
 
@@ -762,25 +762,76 @@ function begin() {
   if (started) return; started = true;
   $("start").classList.add("gone");
   keepAwake(); playMusic();
+  if (document.documentElement.classList.contains("touch")) showBar();
   document.documentElement.requestFullscreen?.().catch(() => {});
 }
 addEventListener("pointerdown", begin);
+
+// One action table for the keyboard and the touch bar.
+const FILTERS = ["all", "cyber", "geo", "ai"], FILTER_LABEL = { all: "All", cyber: "Cyber", geo: "World", ai: "AI" };
+const ACTIONS = {
+  play:   () => { music.on ? pauseMusic() : playMusic(); },
+  track:  () => { music.on ? crossfade(XF_FAST) : playMusic(); },
+  mute:   () => toggleMute(),
+  next:   () => showNext(1),
+  prev:   () => showNext(-1),
+  filter: () => { news.filter = FILTERS[(FILTERS.indexOf(news.filter) + 1) % FILTERS.length]; rebuildQueue(true); },
+  theme:  () => setTheme(document.documentElement.dataset.theme === "light" ? "dark" : "light"),
+  fs:     () => toggleFs(),
+  help:   () => $("help").classList.toggle("gone"),
+  unlens: () => { if (!news.topic) return; news.topic = null; rebuildQueue(false); paintLens(); if (news.cur) buildGraph(news.cur); },
+};
+function doAction(name) { ACTIONS[name]?.(); paintBar(); setTimeout(paintBar, 400); } // music state settles asynchronously
 
 addEventListener("keydown", (e) => {
   if (e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key.toLowerCase();
   if (!started) { begin(); return; }
-  if (k === " ") { e.preventDefault(); music.on ? pauseMusic() : playMusic(); }
-  else if (k === "n") { music.on ? crossfade(XF_FAST) : playMusic(); }
-  else if (k === "m") toggleMute();
-  else if (k === "arrowright") showNext(1);
-  else if (k === "arrowleft") showNext(-1);
-  else if (k === "1" || k === "2" || k === "3" || k === "4") { news.filter = { 1: "all", 2: "cyber", 3: "geo", 4: "ai" }[k]; rebuildQueue(true); }
-  else if (k === "t") setTheme(document.documentElement.dataset.theme === "light" ? "dark" : "light");
-  else if (k === "f") toggleFs();
-  else if (k === "h") $("help").classList.toggle("gone");
-  else if (k === "escape" && news.topic) { news.topic = null; rebuildQueue(false); paintLens(); if (news.cur) buildGraph(news.cur); }
+  if (k === " ") e.preventDefault();
+  if (k === "1" || k === "2" || k === "3" || k === "4") { news.filter = FILTERS[k - 1]; rebuildQueue(true); paintBar(); return; }
+  const name = { " ": "play", n: "track", m: "mute", arrowright: "next", arrowleft: "prev", t: "theme", f: "fs", h: "help", escape: "unlens" }[k];
+  if (name) doAction(name);
 });
+
+/* Touch: a control bar (auto-hides, tap the screen to bring it back), swipe left/right for stories,
+   and tap to close the help sheet. Shown on coarse pointers only; keyboard users keep the keys. */
+const touch = matchMedia("(pointer: coarse)").matches || matchMedia("(hover: none)").matches;
+const bar = $("touchbar");
+let barIdle = 0;
+function paintBar() {
+  if (!bar) return;
+  bar.querySelector('[data-act="play"]').setAttribute("aria-pressed", String(music.on));
+  bar.querySelector('[data-act="play"]').setAttribute("aria-label", music.on ? "Pause music" : "Play music");
+  bar.querySelector('[data-act="mute"]').setAttribute("aria-pressed", String(music.muted));
+  bar.querySelector('[data-act="filter"] .lbl').textContent = FILTER_LABEL[news.filter] || "All";
+}
+function showBar() {
+  if (!bar) return;
+  paintBar(); bar.classList.add("on");
+  clearTimeout(barIdle); barIdle = setTimeout(() => bar.classList.remove("on"), 4500);
+}
+if (touch && bar) {
+  document.documentElement.classList.add("touch");
+  if (!document.documentElement.requestFullscreen) bar.querySelector('[data-act="fs"]').hidden = true; // iPhone Safari
+  $("start").querySelector(".cta").textContent = "Tap to begin";
+  $("help").querySelector(".cta").textContent = "Tap to close";
+  if (!music.on) $("cc").textContent = "Tap play to start the music";
+  bar.addEventListener("click", (e) => {
+    const b = e.target.closest("button[data-act]"); if (!b) return;
+    e.stopPropagation(); doAction(b.dataset.act); showBar();
+  });
+  $("help").addEventListener("click", () => $("help").classList.add("gone"));
+  let sx = 0, sy = 0, st = 0;
+  addEventListener("touchstart", (e) => { const t = e.touches[0]; sx = t.clientX; sy = t.clientY; st = Date.now(); }, { passive: true });
+  addEventListener("touchend", (e) => {
+    if (!started || e.target.closest("#touchbar, #help, #lens")) return;
+    const t = e.changedTouches[0], dx = t.clientX - sx, dy = t.clientY - sy;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5 && Date.now() - st < 700) doAction(dx < 0 ? "next" : "prev");
+    showBar();
+  }, { passive: true });
+  addEventListener("pointerdown", () => { if (started) showBar(); });
+  setTimeout(showBar, 0);
+}
 
 let idle = 0;
 addEventListener("pointermove", () => { document.body.classList.add("show-cursor"); clearTimeout(idle); idle = setTimeout(() => document.body.classList.remove("show-cursor"), 2500); });

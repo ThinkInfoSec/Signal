@@ -60,9 +60,20 @@
 
   <div>
     <div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
-    <footer><span class="live" id="live">Live</span><span id="upd"></span><span>Press H for controls</span></footer>
+    <footer><span class="live" id="live">Live</span><span id="upd"></span><span class="keyhint">Press H for controls</span></footer>
   </div>
 </div>
+
+<nav id="touchbar" aria-label="Signal controls">
+  <button type="button" data-act="prev" aria-label="Previous story"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" data-act="play" aria-label="Play music" aria-pressed="false"><svg class="i-play" viewBox="0 0 24 24"><path d="M8 5l11 7-11 7z"/></svg><svg class="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+  <button type="button" data-act="track" aria-label="Next track"><svg viewBox="0 0 24 24"><path d="M6 5l9 7-9 7zM18 5v14"/></svg></button>
+  <button type="button" data-act="mute" aria-label="Mute" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="i-wave" d="M16.5 8.5a5 5 0 010 7"/><path class="i-x" d="M16 9l5 6M21 9l-5 6"/></svg></button>
+  <button type="button" data-act="filter" aria-label="Change news filter"><span class="lbl">All</span></button>
+  <button type="button" data-act="theme" aria-label="Dark or light"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 019.5 4 8 8 0 1020 14.5z"/></svg></button>
+  <button type="button" data-act="fs" aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  <button type="button" data-act="next" aria-label="Next story"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+</nav>
 
 <div class="overlay" id="start">
   <div class="box">
