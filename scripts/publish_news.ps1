@@ -23,7 +23,7 @@ if ($LASTEXITCODE -ne 0) {
   exit $LASTEXITCODE
 }
 
-git add -- news.json
+git add -- news.json insight-cache.json
 git diff --cached --quiet
 if ($LASTEXITCODE -eq 0) {
   Write-Log "unchanged"

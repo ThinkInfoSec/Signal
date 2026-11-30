@@ -23,11 +23,15 @@ jobs:
           python-version: "3.12"
       - name: Test
         run: python -m unittest discover -s tests
+      - name: Install Anthropic SDK
+        run: pip install --quiet anthropic
       - name: Build news.json
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}  # unset: headlines ship without insights
         run: python scripts/build_news.py
       - name: Commit and push if changed
         run: |
-          git add news.json image-cache.json
+          git add news.json image-cache.json insight-cache.json
           if git diff --cached --quiet; then
             echo "News unchanged"
             exit 0

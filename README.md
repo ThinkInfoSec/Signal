@@ -35,7 +35,9 @@ The screen re-reads `news.json` every five minutes. While this PC is on, a sched
 
 `cat` is `cyber`, `geo`, or `ai`. `ts` is Unix time in milliseconds. Titles and summaries are plain text, capped before they are shown.
 
-The AI lane is releases, research, models, and the business around them. It reads OpenAI, Google DeepMind, the Google AI blog, NVIDIA, and Hugging Face for what labs ship and what is in development, plus MIT Technology Review and Ars Technica for independent reporting, and the Financial Times AI feed for valuations, revenue, and deals. Anthropic does not publish a feed; those newsrooms cover it.
+The AI lane is releases, research, models, and the business around them. It reads OpenAI, Google DeepMind, the Google AI blog, NVIDIA, and Hugging Face for what labs ship and what is in development, plus Ars Technica for independent reporting. Anthropic does not publish a feed; those newsrooms cover it. Signal only reads sources a reader can open without a subscription, so paywalled feeds (Financial Times, MIT Technology Review) are left out.
+
+Each item may carry an `insight` object: `core` (the core message in one sentence) and `ai`, `cyber`, `geo` (the implication for AI, cyber security, and geopolitics / hybrid war; empty when there is none). `scripts/insights.py` writes these with Claude in one batched call per run, only for headlines it has not seen, and caches them by link in `insight-cache.json`. It needs the `ANTHROPIC_API_KEY` repository secret; without it, items ship without insights.
 
 ## Fonts and music
 
