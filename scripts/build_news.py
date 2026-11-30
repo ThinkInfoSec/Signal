@@ -22,6 +22,9 @@ from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import insights  # noqa: E402
+
 UA = "ThinkInfoSec-Signal/1.0 (+https://github.com/ThinkInfoSec/Signal)"
 MAX_FEED_BYTES = 5_000_000
 MAX_AGE_MS = 10 * 24 * 60 * 60 * 1000
@@ -48,9 +51,8 @@ FEEDS = [
     {"name": "Google AI", "cat": "ai", "url": "https://blog.google/technology/ai/rss/"},
     {"name": "NVIDIA", "cat": "ai", "url": "https://blogs.nvidia.com/feed/"},
     {"name": "Hugging Face", "cat": "ai", "url": "https://huggingface.co/blog/feed.xml"},
-    {"name": "MIT Technology Review", "cat": "ai", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed"},
     {"name": "Ars Technica", "cat": "ai", "url": "https://arstechnica.com/ai/feed/"},
-    {"name": "Financial Times", "cat": "ai", "url": "https://www.ft.com/artificial-intelligence?format=rss"},
+    # Free-to-read only: Financial Times (hard paywall) and MIT Technology Review (metered) were dropped.
 ]
 
 
@@ -424,6 +426,8 @@ def main() -> int:
     items.sort(key=lambda item: item["ts"], reverse=True)
     cache = add_og_images(items, load_cache())
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+    insight_cache = insights.add_insights(items, insights.load_cache())
+    insights.CACHE.write_text(json.dumps(insight_cache, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     payload = {
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "items": items,
