@@ -1,22 +1,275 @@
 {
-  "generated": "2026-11-30T15:51:24Z",
+  "generated": "2026-11-30T23:36:15Z",
   "items": [
+    {
+      "source": "RNZ World",
+      "cat": "geo",
+      "title": "Rumours of encryption breakthrough spark alarm",
+      "summary": "There are rumours of a major and potentially disruptive development in digital cryptography which could break widely used encryption.",
+      "ts": 1796081267000,
+      "link": "https://www.rnz.co.nz/news/world/2926202/rumours-of-encryption-breakthrough-spark-alarm",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--mhYaBxB1--/t_tohu-badge-facebook/f_auto/q_auto/4MLJEE9_copyright_image_245299"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "summary": "A new Google Authenticator update released today is causing the app to crash immediately upon launch on iPhones running iOS 27, preventing users from accessing their two-factor authentication (2FA) codes and locking some out of their online accounts. [...]",
+      "ts": 1796080589000,
+      "link": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2024/07/31/google-authenticator.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Did Palestine just lose its staunchest supporter in Europe?",
+      "summary": "Spain’s Pedro Sanchez has been defeated in Sunday’s election and the People’s Party and far-right Vox won a majority.",
+      "ts": 1796077325000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/did-palestine-just-lose-its-staunchest-supporter-in-europe?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796077168.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "See how World Cup stadium was transformed into a new venue",
+      "summary": "Doha’s Al Janoub Stadium is set to make sporting history",
+      "ts": 1796077299000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/see-how-world-cup-stadium-was-transformed-into-a-new-venue?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796077281.jpg?resize=1763%2C1080&quality=80"
+    },
+    {
+      "source": "Ars Technica",
+      "cat": "ai",
+      "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+      "summary": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+      "ts": 1796077161000,
+      "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface-500x366.png"
+    },
+    {
+      "source": "Hugging Face",
+      "cat": "ai",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "summary": "",
+      "ts": 1796076902000,
+      "link": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/62543749b777cd32720675c2/SnilgYSOf23n9dCGV1AqM.png"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "US warns of ‘significant deterioration in China’s investment climate’",
+      "summary": "US government advisory warns of growing risks for businesses operating in China, citing recent decrees issued by Beijing",
+      "ts": 1796076616000,
+      "link": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b095ec3-1795776195.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Ars Technica",
+      "cat": "ai",
+      "title": "China’s new export rules may block US access to robotics hardware",
+      "summary": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+      "ts": 1796076450000,
+      "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg"
+    },
     {
       "source": "BBC World",
       "cat": "geo",
-      "title": "Spain's right-wing parties look to form coalition as Sánchez quits Socialist Party over election loss",
+      "title": "Estonia's border shutdown with Russia poses dilemma for families",
+      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
+      "ts": 1796076204000,
+      "link": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464b/live/0cef0450-ed0b-11f1-80a2-134e283dd7fd.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Turnitin confirms student data exposed in education platform breach",
+      "summary": "Education technology company Turnitin has issued an update on last week's cyberattack, confirming that threat actors gained unauthorized access to certain systems between October 1 and November 23. [...]",
+      "ts": 1796073986000,
+      "link": "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/turnitin.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Nine nations sign charter for world’s first global defence bank",
+      "summary": "Canada has championed the creation of the DSRB bank, securing roughly $4bn to fund defence projects among member states.",
+      "ts": 1796072831000,
+      "link": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/cxc-1796067251.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Poland’s president blocks bid to ease restrictions on abortion",
+      "summary": "The bills would have allowed abortions in ⁠cases of foetal ⁠abnormalities and decriminalised assistance in obtaining one",
+      "ts": 1796072088000,
+      "link": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/epa_6b0dd669b81f-1796068969.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
+      "summary": "Georgetown academic is subject of several legal challenges, as the Trump administration seeks to deport him.",
+      "ts": 1796071895000,
+      "link": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0dd47d97200-1796068477.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Kenyan conservationist arrested after search reveals guns, tusks and skins",
+      "summary": "Ol Pejeta conservancy says CEO Justin Heath will step down from his role as investigation continues.",
+      "ts": 1796071120000,
+      "link": "https://www.aljazeera.com/news/2026/11/30/kenyan-conservationist-arrested-after-search-reveals-guns-tusks-and-skins?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AP26333562654081-1796067849.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Rihanna speaks about 'terrifying' drive-by shooting at her home for first time",
+      "summary": "A 36-year-old woman has been charged with attempted murder for the shooting in March.",
+      "ts": 1796070307000,
+      "link": "https://www.bbc.co.uk/news/articles/cr0jxd6w5zevo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7842/live/e3bf6860-ecf9-11f1-acab-11ae6ecdc5c2.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "German drugstore dm discloses Bazaarvoice customer data breach",
+      "summary": "German drugstore retailer dm informed customers that their personal information were exposed in a data breach at Bazaarvoice, a third-party service it uses to collect and manage product reviews. [...]",
+      "ts": 1796069939000,
+      "link": "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/dm.jpg"
+    },
+    {
+      "source": "Ars Technica",
+      "cat": "ai",
+      "title": "Amazon takes another shot at productivity software, this time with AI agents",
+      "summary": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+      "ts": 1796069616000,
+      "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+      "summary": "European states reiterate support for Kyiv but say they fear broader escalation of conflict with Russia.",
+      "ts": 1796068230000,
+      "link": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261122__D8AN4NQ__v1__HighRes__FinlandRussiaUkraineBalticSecurityTransport-1795425878.jpg?resize=1200%2C610&quality=80"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Lebanon arrests Syrian ex-general wanted in connection with chemical weapons attacks",
+      "summary": "Bassam al-Hassan oversaw Syria's chemical weapons programme and was a senior adviser to ousted President Bashar al-Assad.",
+      "ts": 1796067429000,
+      "link": "https://www.bbc.co.uk/news/articles/cmly74nvjglzo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f58/live/1f2919a0-ece1-11f1-bea7-dbdff43ac2cf.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "What Spain's election means for Europe",
+      "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the right.",
+      "ts": 1796066584000,
+      "link": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb79/live/42e241f0-eceb-11f1-bea7-dbdff43ac2cf.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+      "summary": "Christian Saunders also says that a pilot project to allow a so-called International Stabilisation Force into Gaza could work if done properly.",
+      "ts": 1796064100000,
+      "link": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d3e/live/87c0ff20-ecee-11f1-9371-396fb86471bd.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
+      "summary": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the",
+      "ts": 1796061221000,
+      "link": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq2MJj90z6x4GleZm2EwZ9wESR69ASr1pqT3w3NTt7Lccx5iXdzU8yeikS9udkYPlhqQKNMk3AQgsukQKbKZgzTuQf1ILoob6fneDeHM8x6dagfTFNGqpMxIFmuAEf-_wV9aQSmzYkR3WX7XSwK2c9b6-ObgIs5rtf0pl84734pVhaphwYz3C_AZSeDH32/s1600/ai-models.jpg"
+    },
+    {
+      "source": "Ars Technica",
+      "cat": "ai",
+      "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+      "summary": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+      "ts": 1796059328000,
+      "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Ex-president Duterte pleads not guilty as his crimes against humanity trial opens",
+      "summary": "The Philippines ex-president is charged with three counts of murder and attempted murder allegedly committed during his anti-drug campaign.",
+      "ts": 1796058762000,
+      "link": "https://www.bbc.co.uk/news/articles/ckjre0jn2y9zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad74/live/e29948d0-ed02-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "source": "Google AI",
+      "cat": "ai",
+      "title": "How agents are reshaping software engineering",
+      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "ts": 1796058000000,
+      "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+      "summary": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infected box quietly runs 6 to 8 bandwidth-sharing programs from legitimate platforms such as Pawns.app,",
+      "ts": 1796056732000,
+      "link": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuA97ApO38qgDS4eWumWTXoYFsY00GsioSdgwVmSmO9FIFfkbp1ttRVeUq18cogESoje8nK7WwlsRUS2aSNXxq8joaDOpeFObaN3YlZBm86aafqN5gPrylT_11tx08mjpVSaOLNzfv2qCItsqXQ9Ri_V2S6hFU2jxkvSezS1dLIsjxQUMcHm6fQnUR2_A/s1600/android-botnet.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "ts": 1796055614000,
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/wordpressrockets.jpg"
+    },
+    {
+      "source": "Hugging Face",
+      "cat": "ai",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "summary": "",
+      "ts": 1796055459000,
+      "link": "https://huggingface.co/blog/allenai/olmicro",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "summary": "A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers rep",
+      "ts": 1796054576000,
+      "link": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Spain's right wing seeks coalition as PM resigns as party leader over election loss",
       "summary": "Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.",
       "ts": 1796053603000,
       "link": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "source": "Financial Times",
-      "cat": "ai",
-      "title": "Cyber attack on UK pensions department was ‘AI-enabled’, says Burnham",
-      "summary": "Prime minister warns development of the technology without human controls poses ‘potentially significant consequences for harm’",
-      "ts": 1796053414000,
-      "link": "https://www.ft.com/content/0729dd21-af59-4f59-a1ad-aca66967012f?syn-25a6b1a6=1"
     },
     {
       "source": "BBC World",
@@ -28,31 +281,13 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e02e/live/cfe9fdc0-eccf-11f1-9bde-a990e3a760d4.jpg"
     },
     {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Lebanon detains Syrian general wanted over 2013 Ghouta chemical attacks",
-      "summary": "Bassam al-Hassan faces a French arrest warrant for war crimes charges over his alleged role in 2013 attacks.",
-      "ts": 1796052947000,
-      "link": "https://www.aljazeera.com/news/2026/11/30/lebanon-detains-syrian-general-wanted-over-2013-ghouta-chemical-attacks?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0d96229f-1796052514.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Security shake-up in Iran hints at consolidation of power by supreme leader",
-      "summary": "New positions are created within the security council, while the Ministry of Intelligence is heading for an overhaul.",
-      "ts": 1796052147000,
-      "link": "https://www.aljazeera.com/news/2026/11/30/security-shake-up-in-iran-hint-at-consolidation-of-power-by-supreme-leader?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6ae2f0b7-1793257655.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Are Yemen’s warring parties any closer to peace as they trade attacks?",
-      "summary": "Despite a Houthi proposal for a ceasefire with Saudi Arabia, analysts don't see peace on the horizon.",
-      "ts": 1796052040000,
-      "link": "https://www.aljazeera.com/news/2026/11/30/yemen-warring-parties-closer-peace-trade-strikes?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261128__D8VY3WE__v1__HighRes__YemenSaudiIranUsIsraelWar-1796043308.jpg?resize=1920%2C1440"
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "summary": "A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Othe",
+      "ts": 1796051798000,
+      "link": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg"
     },
     {
       "source": "Hugging Face",
@@ -62,14 +297,6 @@
       "ts": 1796051401000,
       "link": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png"
-    },
-    {
-      "source": "Financial Times",
-      "cat": "ai",
-      "title": "Anthropic delays next model launch to improve safety",
-      "summary": "Chief executive Dario Amodei says work will be pushed back ‘at least’ six weeks",
-      "ts": 1796050973000,
-      "link": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1"
     },
     {
       "source": "BleepingComputer",
@@ -90,15 +317,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
     },
     {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Bulgaria opens attempted murder probe over football violence in Marseille",
-      "summary": "A dozen Levski Sofia fans were injured after they were attacked in the stands by supporters of the French club.",
-      "ts": 1796050250000,
-      "link": "https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0d88ab-1796049067.jpg?resize=1920%2C1440"
-    },
-    {
       "source": "Ars Technica",
       "cat": "ai",
       "title": "OpenAI says Apple is trying to crush its hardware ambitions",
@@ -106,31 +324,6 @@
       "ts": 1796049603000,
       "link": "https://arstechnica.com/tech-policy/2026/11/openai-says-apple-is-trying-to-crush-its-hardware-ambitions/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2280120373-1024x648.jpg"
-    },
-    {
-      "source": "Financial Times",
-      "cat": "ai",
-      "title": "US tech stocks rise at end of bruising month",
-      "summary": "November has been marked by volatile trading as investors’ conviction in AI trade comes under strain",
-      "ts": 1796049498000,
-      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "cat": "ai",
-      "title": "Submit your questions: Will Britain’s economic recovery last?",
-      "summary": "Take part in a live Ask an Expert Q&A with the FT’s economics editors on Thursday, December 3, at 1pm GMT",
-      "ts": 1796048221000,
-      "link": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Who is Santiago Abascal, Vox leader who holds the key to Spain’s government",
-      "summary": "Abascal espouses an 'ethnic, exclusionary vision' of Spain directed at both internal and external enemies.",
-      "ts": 1796047078000,
-      "link": "https://www.aljazeera.com/news/2026/11/30/who-is-santiago-abascal-vox-leader-who-holds-the-key-to-spains-government?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0d6846c937-1796040774.jpg?resize=1920%2C1440"
     },
     {
       "source": "Hugging Face",
@@ -142,33 +335,6 @@
       "image": "https://cdn-uploads.huggingface.co/production/uploads/69aab74c580c07b8490490b2/dWTfDZquH-ILNmu-ysmu3.png"
     },
     {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Javokhir Sindarov leads Gukesh Dommaraju in World Chess Championship final",
-      "summary": "Sindarov enters the sixth game 3-2 ahead of defending champion Gukesh in a meeting between two 20-year-old grandmasters.",
-      "ts": 1796046246000,
-      "link": "https://www.aljazeera.com/sports/2026/11/30/javokhir-sindarov-leads-gukesh-dommaraju-in-world-chess-championship-final?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261124__D8GK6WE__v1__HighRes__SwitzerlandChessWorld-1796040642.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Ex-Philippine leader Rodrigo Duterte on ICC trial: What should we expect?",
-      "summary": "The trial is expected to last for months and extend into 2027, with a verdict unlikely before 2028.",
-      "ts": 1796045610000,
-      "link": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-rodrigo-duterte-on-icc-trial-what-should-we-expect?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-30T083211Z_1965969625_RC28YOA28CVY_RTRMADP_3_WARCRIMES-PHILIPPINES-DUTERTE-RALLY-1796028781.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "French appeals court confirms Sarkozy’s 5-year sentence in Libya funds case",
-      "summary": "Former president fails in bid to overturn conviction over illegal campaign funding from Muammar Gaddafi.",
-      "ts": 1796045527000,
-      "link": "https://www.aljazeera.com/news/2026/11/30/french-court-rejects-sarkozys-appeal-in-libya-financing-case?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0d7d7986-1796046201.jpg?resize=1920%2C1440"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "Insurance provider Pacific Blue Cross investigates cyberattack",
@@ -176,15 +342,6 @@
       "ts": 1796044088000,
       "link": "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/Pacific-Blue-Cross.jpg"
-    },
-    {
-      "source": "MIT Technology Review",
-      "cat": "ai",
-      "title": "Greater Zurich: A frontier lab for physical AI",
-      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firm",
-      "ts": 1796043600000,
-      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Greater-Zurich-The-frontier-lab-for-physical-AI-Faces.png"
     },
     {
       "source": "BleepingComputer",
@@ -203,24 +360,6 @@
       "ts": 1796041382000,
       "link": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Pregnant inmate who took police vehicle recaptured in New Mexico",
-      "summary": "Rebecca Taylor made her escape last week while being taken back to prison from a prenatal appointment.",
-      "ts": 1796040933000,
-      "link": "https://www.bbc.co.uk/news/articles/c6wy9prq22jgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Russian tourist killed in South Africa hippo attack",
-      "summary": "The woman's husband witnessed the attack but he was unharmed, an official tells the BBC.",
-      "ts": 1796040549000,
-      "link": "https://www.bbc.co.uk/news/articles/c6qj5wedydrzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e16b/live/98721330-ecb3-11f1-8c26-c73f200610dd.jpg"
     },
     {
       "source": "The Hacker News",
@@ -259,68 +398,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj4kOAlrNdJPeiYZ8iWNwxba58TktUoF3Ei1ERYUi2vmGcBHdmyaB2FsRHJ0hTkr6DB4ZbMrqK02q-SVbKjpLfunNog-q9O-AXRBuhbOIa4u3p4BXA_9pQt4qZYA9hgc3nxHip1HUIKXaWq7yF7p-6sQ6jYxjYs67wS_CqiGYt4cTP8lr-ZvzFfV5WaMTk/s1600/rubygems.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "More than 100 aftershocks so far recorded after Los Angeles earthquake",
-      "summary": "Expert suggest the follow-up quakes after Saturday's tremors could last a week or two, while weakening over time.",
-      "ts": 1796035062000,
-      "link": "https://www.bbc.co.uk/news/articles/cwp835zjx5d8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ad6/live/264a1350-ecc4-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "RuneScape dev discloses breach, warns players to change passwords",
-      "summary": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
-      "ts": 1796033414000,
-      "link": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/RuneScape.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Modi revives bill to dramatically redraw India's political map",
-      "summary": "The government has tabled a revised bill to increase the number of seats in parliament and redraw India's electoral map.",
-      "ts": 1796033247000,
-      "link": "https://www.bbc.co.uk/news/articles/c3y0xk5488v9o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/40fb/live/6b798430-eca9-11f1-b49d-d3d9eece4b14.jpg"
-    },
-    {
-      "source": "Financial Times",
-      "cat": "ai",
-      "title": "Europe can beat US and China in industrial AI race, says EU envoy",
-      "summary": "Siemens chair Jim Snabe points to continent’s manufacturing expertise as an advantage for practical application of AI",
-      "ts": 1796032803000,
-      "link": "https://www.ft.com/content/102b6f9e-6351-4b8d-9931-8ba61f9dcdc8?syn-25a6b1a6=1"
-    },
-    {
-      "source": "MIT Technology Review",
-      "cat": "ai",
-      "title": "AI learns from us. How can we learn from AI?",
-      "summary": "“Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huck",
-      "ts": 1796032800000,
-      "link": "https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/green-2.jpg?resize=1200,600"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Kim Jong Un to visit China, says state media",
-      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
-      "ts": 1796032416000,
-      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "easyDNS data breach exposes customer personal info, AWS keys",
-      "summary": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
-      "ts": 1796028836000,
-      "link": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/easyDNS-headpic.jpg"
-    },
-    {
       "source": "The Hacker News",
       "cat": "cyber",
       "title": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
@@ -330,91 +407,31 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjdXD_6WFJuQRa-JsiOMUM5sTWr6pK5VGRLdNfvn3leJlrHqI04TAgHA2Y6SuCVKVrGy-rTe83tiaNHAYqfdjjtg6bdHg6e17LIrBqO0ff3nSX3ZHvAYO0msokLYC4neEAO-NWHpoiUUwJkxVdz4JvE1s6uTEd8vmf9Kpesn9DTil5gwMZ8L8LS1jMBnNBH/s1600/android-trojan.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-      "summary": "The Atacama Giant, which lies in a protected area of the Atacama Desert, is thought to be between 600 and 1,000 years old.",
-      "ts": 1796020174000,
-      "link": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2025/live/80463340-ec27-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "source": "Financial Times",
+      "source": "OpenAI",
       "cat": "ai",
-      "title": "What Spain’s lurch to the right means for the EU",
-      "summary": "Also in the newsletter: Europe’s opportunity on agentic AI",
-      "ts": 1796018408000,
-      "link": "https://www.ft.com/content/cd55274b-1ce7-43b0-8c0d-57e262322f4b?syn-25a6b1a6=1"
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "ts": 1796025600000,
+      "link": "https://openai.com/business/customer-stories/netomi-2026",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill"
     },
     {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
-      "summary": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286, carries a CVSS score of 9.1 out of 10.0. \"An E",
-      "ts": 1796017567000,
-      "link": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSV7VTLNMK923QJh8PgwDBLvHpDfXp0nPkruTsKNpTxvql17Egs7oaHcn_ULspUPfy0vdzPs3odx69ae4LKf4IlUhZSQMmuWm6rkT48-RcYdSH2ZOJmd0HGAMVjro9ALQH8gBlby1iOSN55mni-mJGsvZ1LdFul6LNe3Lb2y8dmo1WrBL_nAkVbAcZp2GY/s1600/erlang.jpg"
-    },
-    {
-      "source": "Financial Times",
+      "source": "OpenAI",
       "cat": "ai",
-      "title": "NHS to use AI to identify patients for clinical drug trials in London initiative",
-      "summary": "Tie-up between OneLondon and US start-up Reflection aimed at speeding up recruitment of candidates",
-      "ts": 1796014808000,
-      "link": "https://www.ft.com/content/39bb51eb-cd14-4ef4-acb8-4799319ab5a2?syn-25a6b1a6=1"
+      "title": "People must remain in control of the future",
+      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "ts": 1795996800000,
+      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill"
     },
     {
-      "source": "Financial Times",
+      "source": "OpenAI",
       "cat": "ai",
-      "title": "Europe’s business schools race to catch up on AI",
-      "summary": "Despite lagging behind US and Asian rivals in investment, research and industry access, some see a chance to chart a different course",
-      "ts": 1796013005000,
-      "link": "https://www.ft.com/content/3c5f164a-98e2-4fcc-b449-95ef16dea93a?syn-25a6b1a6=1"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-      "summary": "New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store. [...]",
-      "ts": 1795965402000,
-      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/newbalance.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
-      "summary": "Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations. The APIs include $5 in free monthly credits and pay-as-you-go pricing. [...]",
-      "ts": 1795962029000,
-      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
-      "image": "https://www.bleepstatic.com/content/posts/2026/11/26/webz-dark-web-monitoring-apis-v2.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team,\" the Swiss company said in response to a number of p",
-      "ts": 1795853291000,
-      "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "Suspected Vietnam-Linked Hackers Target Southeast Asia in South China Sea Espionage Campaign",
-      "summary": "A Vietnam-sponsored hacking group has been attributed to attacks targeting Southeast Asian military, government, and legislative organizations with an aim to gather intelligence on South China Sea defense and military agreements. The previously undocumented incursion set, detailed by SOCRadar, has been codenamed WeaveL",
-      "ts": 1795797371000,
-      "link": "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj19T-kU1dmVfKt2PtUQ2I25MGovj8kmv6lMkk6inlif4yLeezJS4kVRTvsARL5UkpTT66jYru6k2b5bmWfjjlkmG4JznSKmkmd4ldXcyxTw3xsU5nP6_jxfWMw9thW37m5usfr-eWAZBHq6bPuS613CIx9XgWxPcSVFcZVgz_9tWd5Nu8YWAxexuqcVPrN/s1600/data.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "Microsoft Store App Found Delivering Vinci RAT Capable of Remote System Control",
-      "summary": "Cybersecurity researchers have disclosed details of a cyber attack in which a threat actor leveraged a Microsoft Store application to deliver a remote access trojan (RAT) called Vinci RAT. The intrusion, according to eSentire, begins with a redirection to a bogus site for a sniping tool (\"snipp.codes-team[.]com\"), from",
-      "ts": 1795780174000,
-      "link": "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpD815FTK1v-12AKbFYOz3fplAY5EWVRrb1mh5LOUSmUmG7u7mdgGnppCpL9-ZaG-3CyWm_2KP4icW3UY1Q3AYG6lEe03ezqY9Jx49mW9SC4D0JqiUhT-Rmet7lin7u1bHdyppzeay-bTKDty53IDUI_P9md3iUp5xaY-ko1U2uBRTkNdPhAVTYuW9hDmO/s1600/ms-store.png"
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "ts": 1795996800000,
+      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill"
     },
     {
       "source": "Hugging Face",
@@ -453,15 +470,6 @@
       "image": "https://huggingface.co/blog/assets/training-swarms/thumbnail.png"
     },
     {
-      "source": "Hugging Face",
-      "cat": "ai",
-      "title": "Where scientists draw the line on AI agents",
-      "summary": "",
-      "ts": 1795632775000,
-      "link": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/F32BgZC_rj0kg99apJlto.png"
-    },
-    {
       "source": "Ars Technica",
       "cat": "ai",
       "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
@@ -480,24 +488,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-1152x648.jpg"
     },
     {
-      "source": "Hugging Face",
-      "cat": "ai",
-      "title": "An Indic Voice Agent with CUGA",
-      "summary": "",
-      "ts": 1795602129000,
-      "link": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/67fe070a4e8cc28ba346f53c/-QNcrxSDbjI8VOCBlhi-C.png"
-    },
-    {
-      "source": "MIT Technology Review",
-      "cat": "ai",
-      "title": "AI is straining America’s open records systems",
-      "summary": "In Panton, Vermont, population 660, town clerk Kyle Rowe did it all. He crafted budgets, paid vendors, handled property tax disputes, and served as the town’s zoning supervisor and presiding elections officer. During morning office hours at the town hall—a wood-frame structure built as a church in 1858—he also fielded ",
-      "ts": 1795600800000,
-      "link": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/loc-sales2a.jpg?resize=1200,600"
-    },
-    {
       "source": "Ars Technica",
       "cat": "ai",
       "title": "What's going on with the Riemann hypothesis?",
@@ -507,24 +497,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-220180413-1152x648.jpeg"
     },
     {
-      "source": "Ars Technica",
-      "cat": "ai",
-      "title": "Amazon drone crashes on garage after delivering shampoo, draws FAA probe",
-      "summary": "Amazon says Prime Air drones made “hundreds of thousands” of deliveries in 2026.",
-      "ts": 1795546077000,
-      "link": "https://arstechnica.com/gadgets/2026/11/faa-opens-probe-after-amazon-delivery-drone-clips-cable-crashes-into-garage/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/prime-air-mk30-drone-package-loading-1152x648.jpg"
-    },
-    {
-      "source": "Ars Technica",
-      "cat": "ai",
-      "title": "Tidal announces ban on AI-generated music; 27 million tracks will be deleted",
-      "summary": "AI songs account for 6.3 percent of Tidal's catalog, but it's about to be zero.",
-      "ts": 1795541674000,
-      "link": "https://arstechnica.com/ai/2026/11/tidal-will-ban-fully-ai-generated-music-on-december-9/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-1083228790-1152x648.jpg"
-    },
-    {
       "source": "Google AI",
       "cat": "ai",
       "title": "How Gemini is changing the game for Golden State's organization and fans.",
@@ -532,15 +504,6 @@
       "ts": 1795536000000,
       "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
-    },
-    {
-      "source": "Ars Technica",
-      "cat": "ai",
-      "title": "How Trump and Silicon Valley forced Nvidia to take Jensen Huang back",
-      "summary": "Huang’s allies enlisted Trump and Vance to pressure Nvidia’s board into taking him back.",
-      "ts": 1795532210000,
-      "link": "https://arstechnica.com/tech-policy/2026/11/how-trump-and-silicon-valley-forced-nvidia-to-take-jensen-huang-back/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/GettyImages-2297759490-1024x648.jpg"
     },
     {
       "source": "Google DeepMind",
@@ -558,15 +521,6 @@
       "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
       "ts": 1795525200000,
       "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-    },
-    {
-      "source": "Ars Technica",
-      "cat": "ai",
-      "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
-      "summary": "The Cairn AI framework is proving to be a boon for defenders and attackers.",
-      "ts": 1795523405000,
-      "link": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/cairn-banner-500x500.jpg"
     },
     {
       "source": "OpenAI",
@@ -588,15 +542,6 @@
     {
       "source": "OpenAI",
       "cat": "ai",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "summary": "",
-      "ts": 1795478400000,
-      "link": "https://openai.com/business/customer-stories/ifood",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "ai",
       "title": "Clay helps sales teams win with Codex and ChatGPT",
       "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
       "ts": 1795478400000,
@@ -606,20 +551,11 @@
     {
       "source": "OpenAI",
       "cat": "ai",
-      "title": "OpenAI and Cisco introduce Shirudo",
-      "summary": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-      "ts": 1795468800000,
-      "link": "https://openai.com/index/introducing-shirudo",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5K7gFDr3r8vgjdIcsW6RVY/aba5325ce7902e5d1499b907f8e78f0b/shirudo-partner-logos-landscape-2x.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "source": "MIT Technology Review",
-      "cat": "ai",
-      "title": "A legendary philosopher isn’t buying Anthropic’s consciousness argument",
-      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Before going public last week, Anthropic named the possibility that AI could be conscious or sentient as a risk factor for anyone investing. Given “the way we approach model sentienc",
-      "ts": 1795455368000,
-      "link": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/simulacra2a.jpg?resize=1200,600"
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "summary": "",
+      "ts": 1795478400000,
+      "link": "https://openai.com/business/customer-stories/ifood",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4Ts7RsLLSU4iEOxQwBkGgg/cbf56c075004a9ae2c41af4d5f7b428b/ifood-customer-story-social.png?w=1600&h=900&fit=fill"
     },
     {
       "source": "NVIDIA",
@@ -649,24 +585,6 @@
       "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo"
     },
     {
-      "source": "OpenAI",
-      "cat": "ai",
-      "title": "Connected intelligence for in-house legal",
-      "summary": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside counsel.",
-      "ts": 1795420800000,
-      "link": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/40q0vnGDp1zwWuJrVjXtu6/79ebb13b84e11ce1711a27adfd6ffafe/connected-intelligence-for-in-house-legal-cover.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "ai",
-      "title": "Richpanel helps companies automate 50% of support in 30 days",
-      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-      "ts": 1795420800000,
-      "link": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4aVhQ1EicxWg7i6lIkBrLQ/cdabc180f7e5f780dbb43c302e7163d8/richpanel-social.png?w=1600&h=900&fit=fill"
-    },
-    {
       "source": "Krebs on Security",
       "cat": "cyber",
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
@@ -674,15 +592,6 @@
       "ts": 1795221399000,
       "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
       "image": "https://krebsonsecurity.com/wp-content/uploads/2026/11/ransomwarehelp.png"
-    },
-    {
-      "source": "MIT Technology Review",
-      "cat": "ai",
-      "title": "The most misunderstood graph in AI just got a major update",
-      "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also indicates that models aren’t quite as good at tasks that require judgment as they are at coding. The report is an update to the organization’s time horizon plot, which",
-      "ts": 1795198515000,
-      "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-      "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/metr2a.jpg?resize=1200,600"
     }
   ]
 }
