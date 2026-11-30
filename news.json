@@ -1,41 +1,121 @@
 {
-  "generated": "2026-11-29T22:52:38Z",
+  "generated": "2026-11-30T04:10:09Z",
   "items": [
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Bukele threatens Haitian gang members if they do not surrender",
-      "summary": "The Salvadoran president warns gangs to disarm and return missing technicians, or 'what comes next won't be pretty'.",
-      "ts": 1795990701000,
-      "link": "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0c8927e929d-1795983655.jpg?resize=1920%2C1440"
+      "title": "Robot dogs join the fight against Haitian gangs",
+      "summary": "A robot dog was seen taking part in a raid by El Salvador’s forces in Haiti.",
+      "ts": 1796010168000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/robot-dogs-join-the-fight-against-haitian-gangs?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796010122.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "source": "BBC World",
       "cat": "geo",
-      "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
-      "summary": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
-      "ts": 1795987549000,
-      "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg"
+      "title": "Kim Jong Un to visit China, says state media",
+      "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+      "ts": 1796009852000,
+      "link": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7584/live/2b4ad270-ec62-11f1-9c48-bfd2486db13d.jpg"
+    },
+    {
+      "source": "Financial Times",
+      "cat": "ai",
+      "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+      "summary": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
+      "ts": 1796008490000,
+      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+      "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+      "ts": 1796006409000,
+      "link": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9287/live/879a8670-ec61-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "‘Patently false’: SpaceX denies claims that Iran used Starlink to attack US",
-      "summary": "The aerospace company has demanded a retraction from The Washington Post, claiming the story it published was untrue.",
-      "ts": 1795986863000,
-      "link": "https://www.aljazeera.com/news/2026/11/29/patently-false-spacex-denies-claims-that-iran-used-starlink-to-attack-us?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b0bf17d29dc2-1795944829.jpg?resize=1920%2C1440"
+      "title": "Israel to seek death penalty for Palestinian in first case under new law",
+      "summary": "Israel military intends to indict Qadri Samara, accused of killing a settler in occupied West Bank, under amended law.",
+      "ts": 1796004251000,
+      "link": "https://www.aljazeera.com/news/2026/11/30/israel-to-seek-death-penalty-for-palestinian-in-first-case-under-new-law?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/getty_6b0cc4c1ba-1795998913.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+      "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+      "ts": 1796004050000,
+      "link": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6120/live/2bd554a0-ec61-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Egypt football fans pay tribute to victims of road tragedy",
-      "summary": "Supporters of Al Ahly recited verses from the Holy Quran in memory of the victims of the Ring Road accident in Cairo.",
-      "ts": 1795986800000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/egypt-football-fans-pay-tribute-to-victims-of-road-tragedy?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795986771.jpg?resize=1620%2C1080&quality=80"
+      "title": "ICE agent drags man out of shop, sprays people trying to intervene",
+      "summary": "A federal immigration agent was filmed violently dragging a man out of a grocery store in Lamont, California.",
+      "ts": 1796003724000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/ice-agent-drags-man-out-of-shop-sprays-people-trying-to-intervene?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796003700.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Spain’s Feijoo claims election victory, calls for ‘decisive change’",
+      "summary": "Spain’s conservative People’s Party leader Alberto Nunez Feijoo declared victory.",
+      "ts": 1796002799000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-feijoo-claims-election-victory-calls-for-decisive?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1796002720.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Hundreds of Myanmar nationalists protest UN court’s genocide ruling",
+      "summary": "Demonstrators led by Buddhist monks accuse the ICJ's ruling on Rohingya genocide of being anti-Buddhist.",
+      "ts": 1795999675000,
+      "link": "https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0ca27af0f0-1795990139.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Why Argentina’s Congress passed gambling restrictions after years of delay",
+      "summary": "Political insiders say a recent visit from Pope Leo XIV helped propel a long-stagnant bill to unanimous Senate approval.",
+      "ts": 1795998540000,
+      "link": "https://www.aljazeera.com/news/2026/11/30/why-argentinas-congress-passed-gambling-restrictions-after-years-of-delay?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-26T212449Z_1114722522_RC2UVOA84K58_RTRMADP_3_ARGENTINA-POLITICS-1795995875.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Spain’s far-right Vox leader celebrates Sanchez defeat",
+      "summary": "Far-right Vox leader Santiago Abascal hailed Pedro Sanchez’s election defeat shortly after the prime minister conceded.",
+      "ts": 1795997674000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/30/spains-far-right-vox-leader-celebrates-sanchez-defeat?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795997667.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "How Gambian women turn plastic waste into livelihoods",
+      "summary": "From discarded bags to handmade goods, women are finding value in what others throw away.",
+      "ts": 1795997465000,
+      "link": "https://www.aljazeera.com/news/2026/11/30/how-gambian-women-turn-plastic-waste-into-livelihoods?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/IMG_9808-1792605074.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
+      "ts": 1795994375000,
+      "link": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de0c/live/e16a33d0-e711-11f1-8eab-2f1116919fa3.jpg"
     },
     {
       "source": "BBC World",
@@ -45,51 +125,6 @@
       "ts": 1795986057000,
       "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee43/live/e511b200-ec35-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Can new champion Kimi Antonelli overtake F1 legend Lewis Hamilton?",
-      "summary": "Formula One’s youngest world champion, Kimi Antonelli, won Sunday’s Qatar Grand Prix.",
-      "ts": 1795985732000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/11/29/can-new-champion-kimi-antonelli-overtake-f1-legend-lewis-hamilton?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795985711.jpg?resize=1200%2C675"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Gunmen kill 11 coal miners in southwestern Pakistan",
-      "summary": "The killings in Balochistan province come amid a wave of violence against workers in the resource-rich region.",
-      "ts": 1795983467000,
-      "link": "https://www.aljazeera.com/news/2026/11/29/gunmen-kill-11-coal-miners-in-southwestern-pakistan?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/14164043-1788908160.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Eisenkot plays down prospect of forming unity government with Netanyahu",
-      "summary": "Two hold a 'businesslike' meeting after Netanyahu offers to temporarily relinquish power in a unity Israeli government.",
-      "ts": 1795983384000,
-      "link": "https://www.aljazeera.com/news/2026/11/29/eisenkot-plays-down-prospect-of-forming-unity-government-with-netanyahu?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6ae3e169a30c-1793319273.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Is AIPAC losing power in the US?",
-      "summary": "Marc Lamont Hill speaks to Eli Clifton about AIPAC's diminishing power in US elections.",
-      "ts": 1795982400000,
-      "link": "https://www.aljazeera.com/video/upfront/2026/11/29/is-aipac-losing-power-in-the-us?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795979581.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
-      "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
-      "ts": 1795980885000,
-      "link": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/image-1795975104.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "source": "BBC World",
@@ -137,15 +172,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5727/live/c53470b0-ebf1-11f1-99b6-a35a62fa4264.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "The Beach Boys co-founder Mike Love dies aged 85",
-      "summary": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
-      "ts": 1795949434000,
-      "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/713f/live/1ffb15b0-ebdb-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "source": "Financial Times",
       "cat": "ai",
       "title": "AI disruption prompts US law firms to delay private equity deals",
@@ -168,24 +194,6 @@
       "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
       "ts": 1795928411000,
       "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
-      "summary": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
-      "ts": 1795918651000,
-      "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "summary": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
-      "ts": 1795907695000,
-      "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e29/live/615389e0-ea3f-11f1-9fc4-ef897a334b75.jpg"
     },
     {
       "source": "BleepingComputer",
@@ -239,29 +247,12 @@
       "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1"
     },
     {
-      "source": "RNZ World",
-      "cat": "geo",
-      "title": "The British are in a sex slump – is this the case for New Zealand?",
-      "summary": "A study of 40,000 people over three decades found Britons are having less sex, and local experts have thoughts on why the same is happening here.",
-      "ts": 1795831260000,
-      "link": "https://www.rnz.co.nz/life/relationships/love-and-sex/the-british-are-having-less-sex-is-this-the-case-for-new-zealanders",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--0SC1DiWG--/t_tohu-badge-facebook/f_auto/q_auto/4JNI908_becca_tapert_F0ZiHWliGGM_unsplash_jpg"
-    },
-    {
       "source": "Financial Times",
       "cat": "ai",
       "title": "The Chinese car champion turning to police and nurse robots",
       "summary": "Jaecoo owner Chery tries to make up lost ground after coming late to EV revolution",
       "ts": 1795827607000,
       "link": "https://www.ft.com/content/f83dd2dc-f51e-4151-9139-cf1918eb9d0a?syn-25a6b1a6=1"
-    },
-    {
-      "source": "Financial Times",
-      "cat": "ai",
-      "title": "OpenAI countersues Apple for stealing trade secrets",
-      "summary": "The ChatGPT maker also accuses the tech giant of ‘coercing and threatening’ suppliers who work with both companies, as legal battle escalates",
-      "ts": 1795820408000,
-      "link": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1"
     },
     {
       "source": "BleepingComputer",
