@@ -1,86 +1,365 @@
 {
-  "generated": "2026-12-02T03:31:35Z",
+  "generated": "2026-12-03T03:05:31Z",
   "items": [
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Trump praises Azerbaijani rug featuring his face",
-      "summary": "Donald Trump praised a portrait rug gifted by Azerbaijan, calling it a ‘magnificent masterpiece’.",
-      "ts": 1796180984000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/2-12-clip-trump-praises-portrait-rug-from-azerbaijan?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796180689.jpg?resize=1920%2C1080&quality=80"
+      "title": "BBC launches independent review of its coverage of Israel and Palestine",
+      "summary": "Five-member panel to spend a year assessing the BBC's reporting for accuracy, fairness and context.",
+      "ts": 1796265719000,
+      "link": "https://www.aljazeera.com/news/2026/12/3/bbc-launches-independent-review-of-its-coverage-of-israel-and-palestine?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b109fbdd725e-1796251581.jpg?resize=1920%2C1440"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Saudi Arabia, Qatar sign defence cooperation agreement",
-      "summary": "Pact will contribute to the Qatari-Saudi 'defence partnership and enhanced joint coordination', minister says.",
-      "ts": 1796179933000,
-      "link": "https://www.aljazeera.com/news/2026/12/2/saudi-arabia-qatar-sign-defence-cooperation-agreement?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-05-30T094434Z_1557796761_RC2GJLAGQ38I_RTRMADP_3_ASIA-SECURITY-1796178771.jpg?resize=1920%2C1440"
+      "title": "Moment missile hits central Kyiv",
+      "summary": "Dashcam footage captures a missile striking central Kyiv during a Russian attack.",
+      "ts": 1796264697000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796264662.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "US business leaders pay tribute to legendary investor Warren Buffett",
-      "summary": "Bill Gates and Tim Cook lead tributes to 'Oracle of Omaha'.",
-      "ts": 1796178639000,
-      "link": "https://www.aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26259793804090-1796170777_28b81d-1796173654.jpg?resize=1200%2C630&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Canada reveals 125,000 global affairs files were breached in cyberattacks",
-      "summary": "Officials have blamed 'malicious actors' using AI-enabled tools, but further details have yet to be released.",
-      "ts": 1796178562000,
-      "link": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f80c8-1796178120.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Lebanese soldier killed during Hezbollah protests",
-      "summary": "A Lebanese soldier was killed amid protests against the government’s decision to prosecute 13 people.",
-      "ts": 1796176424000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/lebanese-soldier-killed-during-hezbollah-protests?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796176338.jpg?resize=1620%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Two explosions rock Mexico’s Zacatecas state amid cartel turf war",
-      "summary": "Authorities have yet to establish whether the explosions are connected as experts report a rise in bomb attacks.",
-      "ts": 1796176012000,
-      "link": "https://www.aljazeera.com/news/2026/12/2/two-explosions-rock-mexicos-zacatecas-state-amid-cartel-turf-war?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b0f49b9-1796164025.jpg?resize=1920%2C1440"
+      "title": "US Supreme Court weighs challenge to bans on AR-15-style rifles",
+      "summary": "A major Second Amendment case could determine how far states can go in banning the firearms owned by millions.",
+      "ts": 1796264328000,
+      "link": "https://www.aljazeera.com/news/2026/12/3/us-supreme-court-weighs-challenge-to-bans-on-ar-15-style-rifles?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b10cc577b5c-1796262999.jpg?resize=1920%2C1440"
     },
     {
       "source": "RNZ World",
       "cat": "geo",
-      "title": "Death row inmate Christa Pike to be released from prison infirmary after court hearing",
-      "summary": "Christa Pike's lawyer says her client has been kept in isolation inside the prison infirmary since 10 October.",
-      "ts": 1796175518000,
-      "link": "https://www.rnz.co.nz/news/crime-and-justice/2952128/death-row-inmate-christa-pike-to-be-released-from-prison-infirmary-after-court-hearing",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--XZ6gDNQu--/t_tohu-badge-facebook/f_auto/q_auto/4JHEPOM_AFP__20260930__C9RZ99E__v6__HighRes__TopshotUsJusticeExecution_jpg"
+      "title": "Kiwi woman has to spend $120 to tell British officials they lost her passport",
+      "summary": "Sarah Hendrikx is among hundreds of people whose passports and other documents have gone missing.",
+      "ts": 1796263641000,
+      "link": "https://www.rnz.co.nz/news/emergencies_local/2977283/kiwi-woman-has-to-spend-120-to-tell-british-officials-they-lost-her-passport",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--r4Ti-ZDF--/t_tohu-badge-facebook/f_auto/q_auto/4JRBDWR_20260323_141357_jpg_1"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Violent arrest of US mother over apparent parking violation",
-      "summary": "A sheriff’s deputy has been filmed violently arresting a young mother in front of her terrified child in Colorado.",
-      "ts": 1796175025000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/violent-arrest-of-us-mother-over-apparent-parking-violation?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796174936.jpg?resize=1920%2C1079&quality=80"
+      "title": "US appeals court clears the way for Nidal Hasan’s execution",
+      "summary": "The appeals court finds that a lower court erred in granting Hasan a stay of execution pending a habeas corpus petition.",
+      "ts": 1796262339000,
+      "link": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20101115__Was3545141__v1001__HighRes__FilesUsShootingCrime-1791281952.jpg?resize=1200%2C675"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Warren Buffett, legendary investor, dies at 96",
-      "summary": "Warren Buffett, the legendary investor who transformed Berkshire Hathaway into a global business empire, has died.",
-      "ts": 1796174488000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/2/1-12-reported-warren-buffett-oracle-of-omaha-dies-96?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796174362.jpg?resize=1565%2C1080&quality=80"
+      "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+      "summary": "Naftali Bennett's decision complicates Gadi Eisenkot's bid to remove Benjamin Netanyahu from power.",
+      "ts": 1796261420000,
+      "link": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b109856-1796249686.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "summary": "Poland urges missile interceptions over Ukraine, as Italy warns against escalation beyond NATO's southern flank.",
+      "ts": 1796259343000,
+      "link": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b10b266-1796256358.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Paraguay’s former first lady charged with money laundering",
+      "summary": "Paraguay’s former first lady faces money laundering charges over alleged cash payments to furnish her summer home.",
+      "ts": 1796258187000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/paraguays-former-first-lady-charged-with-money-laundering?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796258160.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Morocco’s Hakimi named African Player of the Year",
+      "summary": "Paris St-Germain defender Achraf Hakimi has been named African Player of the Year for a second consecutive year.",
+      "ts": 1796258174000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moroccos-hakimi-named-african-player-of-the-year?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796258118.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "summary": "Ukraine's President Volodymyr Zelensky describes drone strikes as \"absolutely deliberate, brazen and vile Russian terror\".",
+      "ts": 1796256942000,
+      "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f34/live/e7fb0d90-ee6a-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Rubio warns Ukraine war risks spreading into other countries",
+      "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+      "ts": 1796254876000,
+      "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+      "summary": "Independent broker-dealer and investment adviser Osaic Wealth is notifying customers about a security breach that exposed sensitive personal information. [...]",
+      "ts": 1796250759000,
+      "link": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/osaic.jpg"
+    },
+    {
+      "source": "RNZ World",
+      "cat": "geo",
+      "title": "Taylor Swift speaks out against AI - and the internet?",
+      "summary": "The star says demand for photos from her summer wedding to Travis Kelce at Madison Square Garden feels a bit sexist.",
+      "ts": 1796250104000,
+      "link": "https://www.rnz.co.nz/life/people/celebrity/taylor-swift-speaks-out-against-ai-and-the-internet",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--zrNk44Qj--/t_tohu-badge-facebook/f_auto/q_auto/4JE7F3V_cnn_L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXg2Ymc3eWYwMDAwM2I2dHJsdDJ4cGhw_L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2NteDY5Z2RjdjAwMXgyOG5tYXR6Z2h4bGw_JPG"
+    },
+    {
+      "source": "NVIDIA",
+      "cat": "ai",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "summary": "In just one year, the U.S. Department of Energy (DOE)’s Genesis Mission has gone from executive order to hundreds of projects ranging from fusion energy to critical materials. Darío Gil, under secretary for science at the U.S. DOE, and Ian Buck, vice president of hyperscale and high-performance computing at NVIDIA, too",
+      "ts": 1796248698000,
+      "link": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/DAN17063-scaled.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "summary": "Perplexity was targeted by an autonomous AI hacking agent in an unsuccessful attempt to steal cloud credentials that would provide access to advanced AI models through Amazon Bedrock. [...]",
+      "ts": 1796245582000,
+      "link": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "New TZRat Android malware silently livestreams victims’ screens",
+      "summary": "A newly discovered Android remote access trojan (RAT) called TZRat can livestream everything displayed on a device without triggering a sharing prompt or showing an indicator in the status bar. [...]",
+      "ts": 1796245043000,
+      "link": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/android.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Confusion as hundreds feared dead in boat incident off Mauritania",
+      "summary": "The boat left the small fishing town of Bargny in Senegal carrying around 300 people, according to reports.",
+      "ts": 1796244161000,
+      "link": "https://www.bbc.co.uk/news/videos/cqy80jm9497go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f135/live/4fc906d0-ee8d-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "ai",
+      "title": "The demand for frontier intelligence",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "ts": 1796241600000,
+      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6OmckQSE6VeSswlbPSOkbg/755013556a6364910570cbdf1f3ea5fd/the-demand-for-frontier-intelligence-cover.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "ai",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "ts": 1796241600000,
+      "link": "https://openai.com/business/customer-stories/leave-a-nest",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/CAjwnGJWxQUNX7WtcAUCF/9910cec342fd6396fd1b19cdd28371c6/leave-a-nest-knowledge-seo.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+      "summary": "Hackers using the penetration-testing framework CyberStrikeAI breached the Linux systems of an internet service provider (ISP) to query subscriber records and plant PHP shells. [...]",
+      "ts": 1796239857000,
+      "link": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/16/robot.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Foxconn confirms security breach after hackers demand $15 million",
+      "summary": "Electronics manufacturing giant Foxconn has confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company and demanded a $15 million ransom. [...]",
+      "ts": 1796239728000,
+      "link": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/05/13/Foxconn-headpic.jpg"
+    },
+    {
+      "source": "Ars Technica",
+      "cat": "ai",
+      "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "summary": "Google's voice models are finally getting the Gemini 4 treatment.",
+      "ts": 1796239296000,
+      "link": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Trump condemns decision to strip John Wayne's name from California airport",
+      "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+      "ts": 1796234364000,
+      "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
+      "summary": "AI agents and automated traffic are changing the open web, with platforms increasingly requiring proof of identity to protect their services. Token Security examines the emergence of the \"checkpoint web\" and why AI agents need distinct identities, permissions, and accountability. [...]",
+      "ts": 1796231936000,
+      "link": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
+      "image": "https://www.bleepstatic.com/content/posts/2026/12/02/token-security-ai-agents.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
+      "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
+      "ts": 1796230638000,
+      "link": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1a1/live/6bb98f20-ee85-11f1-abd1-5701c4c00f42.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "pCloud confirms hackers accessed encrypted password vaults",
+      "summary": "pCloud Pass has notified users that encrypted copies of their vault data were exposed during the recently disclosed cyberattack. [...]",
+      "ts": 1796227583000,
+      "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/pcloud.jpg"
+    },
+    {
+      "source": "Hugging Face",
+      "cat": "ai",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "summary": "",
+      "ts": 1796227163000,
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Tb7Gm0zs0ibw3PsL9fTyU.png"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+      "summary": "Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them. They sit among 85 flaws the company disclosed yesterday in the quarterly release's security notes, and a device is protected once it runs QP",
+      "ts": 1796225443000,
+      "link": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjOuINx8DBAPgljEtajAfTd2sqi4pPs1zNoWjkL8KvUMekZfVPmv7xexDerY8tkjlbjgWg__jCmbKmFa3EIp5_LeZRQaM-g8xYku5SGVlU4HDV9hVxw3oxcD_tBQAZ3B-OiQamyCTygz1w2EH6MG2qobe6hP_Kru6Wbyey6CseYoZd1UGfSE0SJIUljVUE/s1600/android-patch.jpg"
+    },
+    {
+      "source": "Krebs on Security",
+      "cat": "cyber",
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining ",
+      "ts": 1796224668000,
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/idcheckvendorletter.png"
+    },
+    {
+      "source": "Hugging Face",
+      "cat": "ai",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "summary": "",
+      "ts": 1796224007000,
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "image": "https://cdn-uploads.huggingface.co/production/uploads/64e7ac350c47bf287ca307ef/pcji9hpt2j-SvIv8MLOPS.png"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+      "summary": "Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information. The vulnerabilities are listed below - CVE-2026-13",
+      "ts": 1796223424000,
+      "link": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiVgFewmIkUcw91U7CoOOvwFsNyWbK51sNGSsXeroJAGOG56CQuC3x2wzM-PVMFmSwQOrL-Cy9aOp-oITblLjWtKnVzW1IPBWDvRy-5eX9k6MsfILIwv6bY0VnJ8As0NdosPa26UWTmmGABpTp8gxlLeJJ2MT3DCoUw76IkVQvo44y-A-1sC4NJ_yyHSPfd/s1600/hpe.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "South Africa police investigate funeral parlour fraud after 122 bodies found in Cape Town",
+      "summary": "Investigators believe some of the bodies had been cremated two years ago, but were subsequently discovered at the facility.",
+      "ts": 1796223233000,
+      "link": "https://www.bbc.co.uk/news/articles/ck7v2mqd93mgo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff63/live/46050140-ee55-11f1-b874-cd6f22e3a956.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+      "summary": "The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution. The vulnerability, tracked as CVE-2026-124827 (CVSS score: 9.0), has been codenamed Django4shell by Mohamed K. Fat",
+      "ts": 1796218223000,
+      "link": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIy3g4zppZ3WIYfHDNKS02uZ2poooY4pYG7z4FRq3GuPJTgwJor7OaS7M25JocxJElM_tx3PXstNtdF_q9toRWkooSr8nGnAAEbPitu7IBvG138-LO6ZzrU_0G3Qv3oeO_p9vCN_FduAfHkWM7WEXt2sLdwbC3Owb-7GOKD46flamu6v7lyd4steeE2b7e/s1600/4SHELL.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "WhatsApp blocks logins on iPhones running older iOS versions",
+      "summary": "WhatsApp is logging out all users on outdated iPhones to protect them from malware attacks that could compromise their devices [...]",
+      "ts": 1796216742000,
+      "link": "https://www.bleepingcomputer.com/news/security/whatsapp-blocks-logins-on-iphones-running-older-ios-versions/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/WhatsApp_green.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "Foundational Doesn't Mean Easy: The Security Questions Business Leaders Should Ask About AI",
+      "summary": "Almost every time I talk with people about AI, it's being pushed from the top down. Leadership decides the company needs it, and people in HR, finance, legal, and business development are expected to start using new tools. It rarely starts from the bottom up, and that gap shapes how those teams think about security. Pe",
+      "ts": 1796211000000,
+      "link": "https://thehackernews.com/2026/12/foundational-doesnt-mean-easy-security.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1iusDuMvh9OPAizLdihsKTcccH2Y1CS59PSoXp33yRV1HclTVq3WCf4QYgYKId7K3lYTTuEY_EkTbcMjSaiy7tpOcx2jeZctwMQUKHUEQnO-lCW8aGJoVlDK7LE3Vn175Z3WbueHb5iUnXztuWE8F31337KBqA-w61SYkDVSglUz5tMoTtp2qvzvrUo4/s1600/sansorg.png"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+      "summary": "It would pressure Canada, the UK and others to increase spending in the region, according to a draft of the plan obtained by the BBC.",
+      "ts": 1796206724000,
+      "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+      "summary": "Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of Septe",
+      "ts": 1796203577000,
+      "link": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgJl3rM_bHtJyzcomS0uisFxCWh3NUs1IekcNq9hxNJWXaWj7Ci2dneo8zYcXBxDolyEloNdHFrE2AvqPj4V0ipQBbiiw6y71CxuYh5hr8P-nr8-sN7uKQ3SyqQEh8NTbiJ2jCaKb4YmLy7Um9OBK_Xv3tnk6Q4beCab_MCT2zXh0nXEigMfg_67n8yeq3/s1600/android-debug.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "summary": "Microsoft has disclosed details of a \"rapid, adaptive intrusion\" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI. \"The techniques were largely familiar, but the operation placed PHP shells on three peer serv",
+      "ts": 1796192532000,
+      "link": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhMTC6GoMGs9f2H8jgdBIP_vj6GiPGhlzg5xVRasYDoxiVXEAooE3BR7IxndN50ZH4G6dZ-o1_ihKBJPNcGSgLikD4NdqFRMTLF4zLXfAR3FSs9rbSIYaobeGv9TEmjy-dGKll2D8OueZoGcaEcWpm4ZZnCeOeZSFjBkUR1SlLr2TgCVeaFpDoMSuOD60D/s1600/ms-ai.jpg"
+    },
+    {
+      "source": "RNZ World",
+      "cat": "geo",
+      "title": "Powerful storm hits Southern California, spawning widespread flash floods",
+      "summary": "At least one person is missing and feared killed in debris flow after an intense cyclonic storm drenched Southern California in torrential downpours",
+      "ts": 1796189965000,
+      "link": "https://www.rnz.co.nz/news/world/2958393/powerful-storm-hits-southern-california-spawning-widespread-flash-floods",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--MNKyppBq--/t_tohu-badge-facebook/f_auto/q_auto/4JE8ODF_AFP__20261201__D98666X__v1__HighRes__UsWeatherClimateFloodingCalifornia_jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "North Korea and China pledged closer ties in Kim's first state visit",
+      "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
+      "ts": 1796187842000,
+      "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg"
     },
     {
       "source": "NVIDIA",
@@ -92,6 +371,50 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/GTC-DC-Lebaredian-1-1-scaled.jpg"
     },
     {
+      "source": "OpenAI",
+      "cat": "ai",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "ts": 1796173500000,
+      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/17cVvR9c9ngp0cAHLQkWQW/51d77b4b54aca84dcbc0e8b4f41c111d/openai-salesforce-partnership-social.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "ai",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "summary": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "ts": 1796169600000,
+      "link": "https://openai.com/business/customer-stories/godaddy",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/49alAjopOl34PzTn0GIOM5/971425960e00216d7f99e56ed24f5c2c/GoDaddy-SEO-1920x1080.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "ai",
+      "title": "Momentic builds software tests that adapt as products change",
+      "summary": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "ts": 1796169600000,
+      "link": "https://openai.com/business/customer-stories/momentic",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3ksS0jxpSfU2GlhRNkymbX/7a6b25716dd2ad69bacd76ec317856ea/momentic-quiet-repeat-seo.png?w=1600&h=900&fit=fill"
+    },
+    {
+      "source": "OpenAI",
+      "cat": "ai",
+      "title": "Bringing dots to more people in ChatGPT",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "ts": 1796169600000,
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+    },
+    {
+      "source": "Hugging Face",
+      "cat": "ai",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "summary": "",
+      "ts": 1796169600000,
+      "link": "https://huggingface.co/blog/voice-code-bench",
+      "image": "https://huggingface.co/blog/assets/voice-code-bench/thumbnail.png"
+    },
+    {
       "source": "NVIDIA",
       "cat": "ai",
       "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
@@ -99,15 +422,6 @@
       "ts": 1796166837000,
       "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/kari-briski-spotlight-1920x1080-1.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
-      "summary": "Many of the defendants have been held for years in prison without charge and without evidence being presented against them.",
-      "ts": 1796164349000,
-      "link": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d63c/live/9012aec0-edd0-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "source": "NVIDIA",
@@ -128,60 +442,6 @@
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61119-rrb-nvidias-full-stack-platform-accelerating-us-DEB36307-scaled.jpg"
     },
     {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-      "summary": "A vulnerability in Docker Sandboxes, a tool for running AI coding agents in isolated environments, could leak developers' API keys to an attacker distributing malicious updates to third-party agent kits. [...]",
-      "ts": 1796162345000,
-      "link": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/Docker.jpg"
-    },
-    {
-      "source": "RNZ World",
-      "cat": "geo",
-      "title": "Ten of Sir Michael Caine’s greatest films - and where to watch them",
-      "summary": "Caine starred in more than 100 films from 1950 to 2023 and so there's plenty to enjoy as we celebrate his career.",
-      "ts": 1796159865000,
-      "link": "https://www.rnz.co.nz/life/screens/movies/ten-of-sir-michael-caine-s-greatest-and-where-to-watch-them",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--2S2sWiZE--/t_tohu-badge-facebook/f_auto/q_auto/4JE9FQ7_AFP__20090204__A7A08A03_426__v1__HighRes__Alfie1966Uk_jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-      "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-      "ts": 1796159426000,
-      "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
-    },
-    {
-      "source": "RNZ World",
-      "cat": "geo",
-      "title": "The 2027 'Colour of the Year' was everywhere : will it live on?",
-      "summary": "\"Aqua splash\" is a pale blue-green hue that the global colour authority believes is uplifting, restorative and represents fluidity and freedom.",
-      "ts": 1796158560000,
-      "link": "https://www.rnz.co.nz/life/lifestyle/style/pantone-s-2027-colour-of-the-year-was-everywhere-this-year-will-it-live-on",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--5FPL0z0R--/t_tohu-badge-facebook/f_auto/q_auto/4JE9DMY_cnn_L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXd3Y3VpdmswMDA2M2I2dDluMWRlZXdm_L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3djc2ViMTAwMzAyOG54ODJycjZpeGc_JPG"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "summary": "Fake Windows applications disguised as two-factor authentication tools and an AI image upscaler were available on the Microsoft Store between September and November. [...]",
-      "ts": 1796157325000,
-      "link": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/windows.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "UK probes suspected AI-powered cyberattack on pensions department",
-      "summary": "The Department for Work and Pensions (DWP) in the UK was compromised last week in a cyberattack that likely relied on artificial intelligence tools. [...]",
-      "ts": 1796155181000,
-      "link": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2025/03/20/UK.jpg"
-    },
-    {
       "source": "Ars Technica",
       "cat": "ai",
       "title": "Forget the hyperbole. Here's what Anthropic's encryption paper really means.",
@@ -191,15 +451,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/quantum-cryptography-1152x648.jpg"
     },
     {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Canada says AI-driven attack breached its export permit system",
-      "summary": "Canada's federal government took its New Export Controls Online (NEXCOL) system offline after hackers breached it using AI-powered tools. [...]",
-      "ts": 1796148477000,
-      "link": "https://www.bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/canada.jpg"
-    },
-    {
       "source": "NVIDIA",
       "cat": "ai",
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
@@ -207,33 +458,6 @@
       "ts": 1796148022000,
       "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/logo-lockup-press-aws-1920x1080-1.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Anthropic cryptography disclosure draws backlash after RSA panic",
-      "summary": "Anthropic is facing criticism over how it handled its latest AI-assisted cryptography research after days of widespread speculation that a frontier AI model had cracked RSA-2048 encryption [...]",
-      "ts": 1796147415000,
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/anthropic.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-      "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
-      "ts": 1796147249000,
-      "link": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e1e/live/9ff28f20-eda0-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-      "summary": "It is the latest in a series of tragedies along the dangerous migration route to Spain's Canary Islands.",
-      "ts": 1796145889000,
-      "link": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2513/live/d73a67d0-eda2-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "source": "Google DeepMind",
@@ -263,15 +487,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dE-AjuGs-UdwHKDhcCN7o_SgBGCEy9ikVpRu5SrzuOGUgL4nYFRrPjG4bk1UBufl9i-q5Kev7GQxxPncBGZQyrfFY9t3rHc0DiwZdOV9sayWT9H2GMJd3hAQKpBntSCCODa1BnC4atW8G50quVj7VYiI98iwyzDVrj2KP5xDzlQZO2Y83_Pw-ByypaTd/s1600/whatsapp-ios-exploit.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
-      "summary": "The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the new note was actually of his mother.",
-      "ts": 1796143457000,
-      "link": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ada8/live/fdadf630-eda1-11f1-b42b-bf3e2a1d8570.jpg"
-    },
-    {
       "source": "The Hacker News",
       "cat": "cyber",
       "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
@@ -290,24 +505,6 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Google lets users opt out of AI training on Search activity without disabling Search history",
-      "summary": "Google is rolling out a new privacy setting that lets you stop your Search activity from being used to train its generative AI models without having to turn off Search history entirely. [...]",
-      "ts": 1796141433000,
-      "link": "https://www.bleepingcomputer.com/news/google/google-lets-users-opt-out-of-ai-training-on-search-activity-without-disabling-search-history/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/03/Google.jpg"
-    },
-    {
-      "source": "Hugging Face",
-      "cat": "ai",
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "summary": "",
-      "ts": 1796140615000,
-      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png"
-    },
-    {
       "source": "Hugging Face",
       "cat": "ai",
       "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
@@ -315,87 +512,6 @@
       "ts": 1796140226000,
       "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-      "summary": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub ",
-      "ts": 1796139623000,
-      "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
-      "summary": "The conservatives won Sunday's elections but cannot form a majority without the support of anti-immigration party Vox.",
-      "ts": 1796139417000,
-      "link": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e5ac/live/a76eb870-ed94-11f1-ab94-57f965707d21.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Why the Service Desk Must Rethink Identity Verification",
-      "summary": "AI-powered voice cloning and deepfakes are making traditional identity verification methods increasingly unreliable for IT service desks. Specops Software explains how mandatory identity verification and stronger account recovery controls can help defend against impersonation attacks. [...]",
-      "ts": 1796137271000,
-      "link": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
-      "image": "https://www.bleepstatic.com/content/posts/2026/11/24/specops-vishing.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Japan's largest power company JERA hacked, operations unaffected",
-      "summary": "JERA, Japan's largest power generation company, disclosed a data breach over the weekend after attackers breached its systems and stole data. [...]",
-      "ts": 1796134716000,
-      "link": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/Power_lines_towers_sun.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
-      "summary": "Defence lawyers for the former Philippine president question the existence of a death squad in the city where he was once mayor.",
-      "ts": 1796134281000,
-      "link": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea0a/live/8520bf40-ed92-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-      "ts": 1796132787000,
-      "link": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a97/live/6a8e8c40-ed8b-11f1-97fd-45a1fb62e199.png"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hu",
-      "ts": 1796128587000,
-      "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
-      "summary": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses. Security leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and pro",
-      "ts": 1796124810000,
-      "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s1600/anyrun-1.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
-      "summary": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack. In controlled lab tests published late last week, two security teams separately got it to run code they planted on the syste",
-      "ts": 1796120607000,
-      "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif"
     },
     {
       "source": "NVIDIA",
@@ -414,33 +530,6 @@
       "ts": 1796119247000,
       "link": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/gtc-dc-geonemo.jpeg"
-    },
-    {
-      "source": "NVIDIA",
-      "cat": "ai",
-      "title": "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energy Sources",
-      "summary": "Fusion could become a new source of abundant energy, but harnessing it requires scientists to understand and control some of the most extreme conditions on Earth. To accelerate the calculations behind fusion research, NVIDIA is introducing cuPlasma, a new NVIDIA CUDA-X library for simulating how plasma responds to magn",
-      "ts": 1796119231000,
-      "link": "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/",
-      "image": "https://blogs.nvidia.com/wp-content/uploads/2026/11/ai-for-science-blog-fusion-corp-blog-1920x1080-6002173.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
-      "summary": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus. According to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware ha",
-      "ts": 1796117821000,
-      "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
-      "summary": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday. The flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, bef",
-      "ts": 1796110705000,
-      "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7X-zrY0bLnE_ci7Lfsf8Y9jTiEE93Ag7nVkYbpvWde1bWD7sC1uiLP9iDlqvs1WjeCHVlYdsbgNYc3AqhoD08REuJU94_B07zzV3BsAQMkFIyRlx6bMS4bcGvW199raK_CA8nskN2NLypx_lSTM4TozMof6iwNxLk8eBNY6cUSSE0V49q4e1N2aappN0/s1600/usb.png"
     },
     {
       "source": "Ars Technica",
@@ -551,42 +640,6 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/1cciROJdXYO19P5WOvGQYF/4eec6a1c63d6a8dd0b38b93ab7a583c7/netomi-texture-b-seo.png?w=1600&h=900&fit=fill"
     },
     {
-      "source": "OpenAI",
-      "cat": "ai",
-      "title": "People must remain in control of the future",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "ts": 1795996800000,
-      "link": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "ai",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-      "ts": 1795996800000,
-      "link": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/3wpZ4EhQxXBbBI7CUXgvAD/b7e797bbef2740be65994083bbd7b984/smart-biz-it-dots-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "source": "Hugging Face",
-      "cat": "ai",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "summary": "",
-      "ts": 1795737600000,
-      "link": "https://huggingface.co/blog/video-trainium3",
-      "image": "https://huggingface.co/blog/assets/video-trainium3/thumbnail.jpg"
-    },
-    {
-      "source": "Hugging Face",
-      "cat": "ai",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "summary": "",
-      "ts": 1795693037000,
-      "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/67289c93ff90038d9a6e5675/tbIvyMSISXCm64WYP3atl.png"
-    },
-    {
       "source": "Ars Technica",
       "cat": "ai",
       "title": "Ars Live recap: Don’t expect military attacks on data centers to stop",
@@ -594,15 +647,6 @@
       "ts": 1795625234000,
       "link": "https://arstechnica.com/gadgets/2026/11/ars-live-recap-dont-expect-military-attacks-on-data-centers-to-stop/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/yandex-data-center_sasovo-ryazan-russia-500x500.jpg"
-    },
-    {
-      "source": "Ars Technica",
-      "cat": "ai",
-      "title": "AI may soon change what it means to be a theoretical physicist",
-      "summary": "Frontier AI is already solving problems that once took top physicists a full day.",
-      "ts": 1795608028000,
-      "link": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
-      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/physics-and-ai-1152x648.jpg"
     },
     {
       "source": "Google AI",
@@ -621,40 +665,6 @@
       "ts": 1795525673000,
       "link": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
       "image": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "ai",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "ts": 1795525200000,
-      "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "ai",
-      "title": "Searching for distant planets with Astra",
-      "summary": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-      "ts": 1795518000000,
-      "link": "https://openai.com/index/searching-for-distant-planets-with-astra"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "ai",
-      "title": "How Intentful uses dots to make more time for growth",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-      "ts": 1795478400000,
-      "link": "https://openai.com/business/customer-stories/intentful-dots",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/2DH2aby1xmlzvADCraI7Xi/bbe8b8956578492f2c3fd7326ecbd9e1/intentful-dots-social-c.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "ai",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "ts": 1795478400000,
-      "link": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/24rUSNlLR8iXQysKA6dq12/38954f25812d30bf772691824f747b84/clay-seo-1920.png?w=1600&h=900&fit=fill"
     },
     {
       "source": "Google AI",
