@@ -1,95 +1,194 @@
 {
-  "generated": "2026-12-05T03:37:21Z",
+  "generated": "2026-12-05T12:42:25Z",
   "items": [
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "ts": 1796473719000,
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "‘The public needs to know which voting records are AI’",
+      "summary": "‘The public needs to know which voting records are AI’",
+      "ts": 1796472390000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/nigeria-opinion-horizontal-thumb-1796472376.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
+      "summary": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
+      "ts": 1796471742000,
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2025/05/2025-03-15T141127Z_609516030_RC2JDDA585IH_RTRMADP_3_PAKISTAN-ATTACK-1746548211.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
+      "summary": "Snow has blanketed parts of Indian-administered Kashmir as northern areas see the season's first snowfall.",
+      "ts": 1796471695000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796471327.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "ts": 1796471171000,
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+      "summary": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
+      "ts": 1796470170000,
+      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-02T064709Z_2001710865_RC2HZOAUUI53_RTRMADP_3_IRAN-CRISIS-OMAN-HORMUZ-1796472500.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warnin",
+      "ts": 1796469421000,
+      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "The State of Cybersecurity in the Age of AI",
+      "summary": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities,",
+      "ts": 1796469408000,
+      "link": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-ovHwdm6pycOsuXaXYHEIedr7ffICfD8k_EhlFZ8kCLsBcGk8LMIrDzyRvSnU5av_lNNrBVqRmkUK41sc2qKEWT0MhvhZOjcyMcof6bQmEXU1fpBeacWYvJFtiKEje1YRWoDdtEpJxZJa6_PozfDkvKBOHyfz70zoNpKJ34qpcvRsaEfspt1l3UtDXjU/s1600/state.png"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
+      "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
+      "ts": 1796469083000,
+      "link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b13de43d1fa-1796464195.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
+      "summary": "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles.",
+      "ts": 1796468925000,
+      "link": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/IMG_4173-1796462823.jpeg?resize=1920%2C1440"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+      "summary": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vu",
+      "ts": 1796468699000,
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "ts": 1796468380000,
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Gaza families face winter storms in fragile, flooded tents",
+      "summary": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
+      "ts": 1796468053000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796467992.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
+      "summary": "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats.",
+      "ts": 1796467450000,
+      "link": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/GettyImages-2307587512-1796462807_a9b14c-1796463694.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "ts": 1796465048000,
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "ts": 1796460880000,
+      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "ts": 1796450738000,
+      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace un",
+      "ts": 1796450122000,
+      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them",
+      "ts": 1796449869000,
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
+    },
     {
       "source": "BBC World",
       "cat": "geo",
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "ts": 1796441653000,
+      "ts": 1796442488000,
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg"
     },
     {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Armed fighters take foreign hostages at Pakistan’s Barrick copper-gold mine",
-      "summary": "Operation to release ‌hostages by Pakistani security forces is ongoing, Balochistan province's chief minister says.",
-      "ts": 1796440228000,
-      "link": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/04/ap_69ef8889cb5a1-1777305737.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
-      "summary": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
-      "ts": 1796439877000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1796439467.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
       "source": "BBC World",
       "cat": "geo",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "ts": 1796438055000,
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "ICC hears testimony linking ex-Philippines president to death squads",
-      "summary": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
-      "ts": 1796437674000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-02.17.25-1796437213.png?resize=1200%2C630"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
-      "summary": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
-      "ts": 1796436888000,
-      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b135ebeee-1796431550.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
-      "summary": "Euro-Med Human Rights Monitor raises suspicions of Israel exporting metals from Gaza rubble to Europe.",
-      "ts": 1796433679000,
-      "link": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-07T073040Z_797516516_RC25YNAQ6XSR_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-1796429437.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-      "summary": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
-      "ts": 1796428800000,
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/09/2017-03-15T120000Z_1736129723_RC1F38C60020_RTRMADP_3_IRAQ-SYRIA-ISIS-1790758272.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-      "summary": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
-      "ts": 1796428036000,
-      "link": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b134060eb-1796423777.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
-      "summary": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
-      "ts": 1796427938000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-04-at-23.37.56-1796427596.png?resize=1200%2C675"
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "ts": 1796442246000,
+      "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"
     },
     {
       "source": "BleepingComputer",
@@ -99,24 +198,6 @@
       "ts": 1796421402000,
       "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/g.skill-header.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "ts": 1796418882000,
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "summary": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "ts": 1796417686000,
-      "link": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/43e5/live/348874d0-f01a-11f1-9198-bb1a645c2481.jpg"
     },
     {
       "source": "Ars Technica",
@@ -144,33 +225,6 @@
       "ts": 1796411899000,
       "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/09/24/TeamCity.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
-      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
-      "ts": 1796410939000,
-      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71c9/live/8e920a30-efe9-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "ts": 1796409287000,
-      "link": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "ts": 1796408392000,
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg"
     },
     {
       "source": "BleepingComputer",
@@ -218,15 +272,6 @@
       "image": "https://www.bleepstatic.com/content/posts/2026/12/03/gendigital-can-you-hack-this.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Botswana Star diamond set for world tour before it is cut up and auctioned",
-      "summary": "The 1,098-carat diamond was formed more than 100 miles beneath the Earth's surface and is one of the world's largest.",
-      "ts": 1796396125000,
-      "link": "https://www.bbc.co.uk/news/articles/c6j4rlg0ln0jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ab/live/d07aeeb0-efe6-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "Hackers use 820 YouTube videos to spread Roblox-themed malware",
@@ -263,15 +308,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhLK_HY32yFzqhiGmMeKoXuozXiOaPNrOX0V3mKLZYGr4TCFJbY570jXejqSsVByALf0cLeUs3ihER-ZpBLlSNBCrJRCFbTpOlWWH_ZdOuGZlagJCwjmRu4VExHFB-cGMTGTctcHG0D9Vz_YlVZ_YZ627r5nVR6_Xavf129GUfeQ3F8Utbil1qEPr1ce7g/s1600/alibaba-prompt.jpg"
     },
     {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-      "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers trackin",
-      "ts": 1796382107000,
-      "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh1lhzM9gvAcqTP2VDEeMEavw4YIyevSCWgMsZXCPtHvQuusE_PuootsjsZD48hi1Ribh1612M50OlRLXxPMZfFgjo9DQhkKUQXa7TQ9lZFuBLe5AC9n8yTeTJB98Bu_cap2ks_WWC9TODtv1OtZXZwD-BD39uzkPgKumOvrCTErYt_T2vrNJggsBPZ75s/s1600/MAIN.jpg"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "Hackers now exploiting critical Veeam flaws patched in August",
@@ -281,15 +317,6 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/11/06/Veeam-headpic.jpg"
     },
     {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-      "summary": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warnin",
-      "ts": 1796378199000,
-      "link": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgczSftYv401DpiIjdny_9cqjVpNHCO7HH9vfHvW8EJTDYJOSYeYT7qgIZaDTF0HsTdPnNo5CLYtChhjXREwmuSMxGXuvjCW9VvLzqKU22X0Oqt-R9usAVbcE7Y-qTHpzB5YRW-auOj_o_1rwl0HnSSGDQ7YBDUmGaMHBKKXNR2X39EaPBDF1Feq_TknWU/s1600/chrome-tls.jpg"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
@@ -297,42 +324,6 @@
       "ts": 1796377462000,
       "link": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Meta-headpic.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-      "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as ",
-      "ts": 1796369218000,
-      "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh8o9fp1qseiQex27goemcSy12tMswG_U_6P5CyU6jFLFnKyucfmUuHX6Brjt0JW0Jja4vQEr31RJvojOcuFh5T8iPxFHwHdp2vazp54V93JJyaISuzleLQK6byeDaKhfaY0bCKv_Cx2ZWD9Ve99fBve5seQe4RKxqmpbQoEK4cAxsHjpUy7mpkHQmU13g/s1600/zimbra-hacking.png"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-      "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this mont",
-      "ts": 1796368137000,
-      "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZQqU6b1iqH4-VsBg1RwK7oAiQBbY9bg-TBfZK5xFCoEUTtqwgYYjvaCtKNs6gysNk3vwi_-G7mzsNXWhlaaN331jcfPby9oHoTpFThFyk31cgbxd9EQ47L6LdIzZgEBmVOXSr4T_szYFQiBKK4lw-Yvo0UnT62kwwhyXwNeT4hYyPDrBCkeplDkK2exgL/s1600/uk-ransomware.png"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active e",
-      "ts": 1796357954000,
-      "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg"
-    },
-    {
-      "source": "RNZ World",
-      "cat": "geo",
-      "title": "He's written hundreds of obituaries for the New York Times: here are some life lessons",
-      "summary": "Sam Roberts has written hundreds of obituaries for the New York Times. His new book explores the craft, the quirks and the sometimes surprising stories behind writing about the dearly and the nearly departed.",
-      "ts": 1796346697000,
-      "link": "https://www.rnz.co.nz/life/people/lessons-in-life-learned-from-writing-about-the-dead",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--hRZkK8hv--/t_tohu-badge-facebook/f_auto/q_auto/4JEB2GL_Sam_Roberts_by_Marie_Salerno_2_A_632x790_jpg"
     },
     {
       "source": "OpenAI",
