@@ -1,32 +1,104 @@
 {
-  "generated": "2026-12-05T20:57:41Z",
+  "generated": "2026-12-06T02:17:56Z",
   "items": [
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
+      "ts": 1796522536000,
+      "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AFP__20251207__87CG36X__v1__HighRes__DrcongoConflict-1765273220.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
+      "summary": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
+      "ts": 1796522438000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-01.56.51-1796522341.png?resize=1200%2C675"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "France to slash Russian tourist visas by half in 2027",
+      "summary": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
+      "ts": 1796520714000,
+      "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261205__D9KT2HK__v1__HighRes__EstoniaFranceDiplomacyNatoDefence-1796516725.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
+      "summary": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
+      "ts": 1796519095000,
+      "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26339211700938-1796515135.jpg?resize=1200%2C675"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Cars swept away as floods devastate Portugal’s Azores",
+      "summary": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
+      "ts": 1796516479000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-00.17.29-1796516353.png?resize=1200%2C675"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
+      "summary": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
+      "ts": 1796515200000,
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b14aa6264f0-1796516450_bad442-1796518274.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
+      "summary": "A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.",
+      "ts": 1796514467000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796514434.jpg?resize=1919%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Bethlehem Christmas tree lights up during troubled times",
+      "summary": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
+      "ts": 1796513985000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-23.36.27-1796513869.png?resize=1200%2C675"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "ts": 1796512191000,
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
     {
       "source": "BBC World",
       "cat": "geo",
       "title": "US military executes Fort Hood attacker by firing squad",
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "ts": 1796504165000,
+      "ts": 1796507309000,
       "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
     },
     {
-      "source": "Al Jazeera",
+      "source": "BBC World",
       "cat": "geo",
-      "title": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-      "summary": "US Army executes Nidal Hasan by firing squad at Fort Hood",
-      "ts": 1796502880000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/us-army-executes-nidal-hasan-by-firing-squad-at-fort-hood?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796502749.jpg?resize=1620%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Protesters carry ‘coffins’ in march against UK immigration reforms",
-      "summary": "Protesters marched in London against UK immigration reforms due to take effect in January.",
-      "ts": 1796502862000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/protesters-carry-coffins-in-march-against-uk-immigration-reforms?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796502848.jpg?resize=1920%2C1080&quality=80"
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "ts": 1796503573000,
+      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
     },
     {
       "source": "BleepingComputer",
@@ -38,24 +110,6 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/05/mixpanel-header.jpg"
     },
     {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Hezbollah supporters block roads in protest over disarmament",
-      "summary": "Hezbollah supporters block roads in protest over disarmament",
-      "ts": 1796502674000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/hezbollah-supporters-block-roads-in-protest-over-disarmament?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796499374.jpg?resize=1620%2C1080&quality=80"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "ts": 1796502655000,
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
-    },
-    {
       "source": "BBC World",
       "cat": "geo",
       "title": "Greece tax site temporarily taken offline over cyber-attack",
@@ -63,51 +117,6 @@
       "ts": 1796501796000,
       "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Is Iran’s influence weakening in Iraq?",
-      "summary": "Drive for state control of oil and arms rises tension with Tehran.",
-      "ts": 1796501201000,
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796495390.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
-      "summary": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
-      "ts": 1796500603000,
-      "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/923175320_122404567784000888_6654977959792866373_n-1796401832-1796492314.webp?resize=1200%2C675"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
-      "summary": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate.",
-      "ts": 1796499777000,
-      "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b1444fa-1796490490.jpg?resize=1200%2C675"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
-      "summary": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
-      "ts": 1796499640000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/thumb-1796499614.png?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
-      "summary": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'.",
-      "ts": 1796499328000,
-      "link": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1453dd66cdd-1796494301.jpg?resize=1920%2C1440"
     },
     {
       "source": "BleepingComputer",
@@ -234,15 +243,6 @@
       "ts": 1796461200000,
       "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "ts": 1796450738000,
-      "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg"
     },
     {
       "source": "The Hacker News",
