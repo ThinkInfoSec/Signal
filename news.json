@@ -1,131 +1,185 @@
 {
-  "generated": "2026-12-06T10:37:47Z",
+  "generated": "2026-12-06T18:56:25Z",
   "items": [
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
-      "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
-      "ts": 1796550877000,
-      "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261206__D9M42ZY__v1__HighRes__MmaUfcSauMiddleweight-1796548561.jpg?resize=1920%2C1440"
+      "title": "Flash floods tear through villages in Indonesia’s Aceh",
+      "summary": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
+      "ts": 1796582904000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796582800.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
-      "summary": "Hosts USA deafeated Mexico 3-1 in their third-place match.",
-      "ts": 1796549013000,
-      "link": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b14f8640ec89-1796536420.jpg?resize=1920%2C1440"
+      "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
+      "summary": "Mohammed Kudus's stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.",
+      "ts": 1796582337000,
+      "link": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15a448-1796580424_e45c64-1796582256.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "ts": 1796582209000,
+      "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/principal.jpg"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
-      "summary": "The announcement comes after the companies said they had discovered weaknesses in existing systems.",
-      "ts": 1796548597000,
-      "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/2026-06-05T185337Z_1886587083_RC2UNLANZBNH_RTRMADP_3_ANTHROPIC-AI-1785901840.jpg?resize=1920%2C1440"
+      "title": "Why are right-wing parties winning more votes in Europe?",
+      "summary": "Vote share for right-wing parties is on the rise across the European Union.",
+      "ts": 1796581505000,
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261129__D8ZC7BR__v1__MidRes__SpainElectionPoliticsVote-1796578602.jpg?resize=1200%2C630"
+    },
+    {
+      "source": "RNZ World",
+      "cat": "geo",
+      "title": "Her boyfriend is addicted to AI, and it’s ruining their relationship",
+      "summary": "What happens when romantic \"emotional labour\" is outsourced to AI?",
+      "ts": 1796581246000,
+      "link": "https://www.rnz.co.nz/life/relationships/love-and-sex/her-boyfriend-is-addicted-to-ai-and-it-s-ruining-their-relationship",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--DtJ1_vUO--/t_tohu-badge-facebook/f_auto/q_auto/4JE5LJZ_cnn_L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgzNmZ1ajEwMDA0M2I2dDhmMWR6OWgx_L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3Y3MGhnZzAwMHkyOXA2Mm81azh3ZGk_JPG"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+      "summary": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+      "ts": 1796580164000,
+      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f40/live/6929d060-f1a2-11f1-b840-d5fc1d3f36fd.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Iran grants women motorcycle licences, requires hijab",
+      "summary": "Female officers and instructors to train and test women for new licenses.",
+      "ts": 1796580011000,
+      "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T163641Z_1242752988_RC2C2PAKDTY5_RTRMADP_3_IRAN-WOMEN-MOTORCYCLE-1-1796576335.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "summary": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "ts": 1796577794000,
+      "link": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+      "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "ts": 1796577489000,
+      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d73/live/01c5a560-f194-11f1-b30f-27f96ceff6c8.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
+      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
+      "ts": 1796577488000,
+      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61a8/live/8919c840-f197-11f1-b689-afaf8beccd4b.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
+      "summary": "The Democrat from New York was elected majority leader last week, despite a challenge from the progressive wing.",
+      "ts": 1796575787000,
+      "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b157bb7e4a7-1796570039.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+      "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
+      "ts": 1796575542000,
+      "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "ts": 1796575533000,
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Commission says Manchester City officials misled inquiry into club finances",
+      "summary": "Premier League releases commission's full decision weeks after club found guilty of 114 breaches of financial rules.",
+      "ts": 1796575403000,
+      "link": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b158f67c3-1796575079_ebb631-1796575360.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Iran’s ski resort where you can hit the slopes before work",
+      "summary": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
+      "ts": 1796575245000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796575136.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
+      "summary": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
+      "ts": 1796574909000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796574675.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "summary": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "ts": 1796570005000,
+      "link": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/monash.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Hamas military chief killed in overnight Gaza strike",
+      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "ts": 1796559422000,
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "source": "BBC World",
       "cat": "geo",
       "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "ts": 1796548343000,
+      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "ts": 1796554278000,
       "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg"
     },
     {
       "source": "BBC World",
       "cat": "geo",
-      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "ts": 1796548088000,
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
-      "summary": "Two journalists attended the execution of Fort Hood shooter Nidal Hasan, describing it as a 'surreal' near-silent event.",
-      "ts": 1796547839000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796547848.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
-      "summary": "The racist depiction of St Nicholas's aide has long been a Dutch staple. That is now changing.",
-      "ts": 1796545695000,
-      "link": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20341517060767-1796540001.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
-      "summary": "The win, Benavidez's 27th by knockout, improves his professional career record to 33-0.",
-      "ts": 1796544896000,
-      "link": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b14fffbcd3f-1796538363.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
-      "summary": "Mike Waltz says he will be a ‘fighter’ for President Donald Trump as he prepares to become new White House",
-      "ts": 1796544494000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796544422.jpg?resize=1620%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
-      "summary": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
-      "ts": 1796541307000,
-      "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261205__D9LM8ZA__v1__HighRes__FblEngUkrWomenWc2027-1796538892.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "ts": 1796527281000,
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-      "ts": 1796526285000,
-      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "ts": 1796507309000,
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "ts": 1796503573000,
-      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg"
+      "title": "'Cutting contact with my family was devastating, but I found peace'",
+      "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
+      "ts": 1796547509000,
+      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea33/live/50c52980-efdf-11f1-a14b-41252eb5a417.jpg"
     },
     {
       "source": "BleepingComputer",
@@ -144,15 +198,6 @@
       "ts": 1796498951000,
       "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
       "image": "https://www.bleepstatic.com/content/hl-images/2022/05/12/ai-cybersecurity-hacker.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "ts": 1796497455000,
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
     },
     {
       "source": "The Hacker News",
@@ -227,15 +272,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-      "ts": 1796465048000,
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"
-    },
-    {
       "source": "OpenAI",
       "cat": "ai",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
@@ -290,24 +326,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
     },
     {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
-      "summary": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
-      "ts": 1796411899000,
-      "link": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/09/24/TeamCity.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "summary": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-      "ts": 1796407789000,
-      "link": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2021/09/23/Chrome.jpg"
-    },
-    {
       "source": "The Hacker News",
       "cat": "cyber",
       "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
@@ -333,15 +351,6 @@
       "ts": 1796398206000,
       "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
       "image": "https://cdn-uploads.huggingface.co/production/uploads/68aea9113e6515ab6246bc1a/qlHcLMa3T031GlcmUkMbY.png"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "summary": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they execute. [...]",
-      "ts": 1796396410000,
-      "link": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "image": "https://www.bleepstatic.com/content/posts/2026/12/03/gendigital-can-you-hack-this.jpg"
     },
     {
       "source": "OpenAI",
