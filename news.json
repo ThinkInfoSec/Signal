@@ -1,86 +1,113 @@
 {
-  "generated": "2026-12-06T02:17:56Z",
+  "generated": "2026-12-06T10:37:47Z",
   "items": [
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-      "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
-      "ts": 1796522536000,
-      "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2025/12/AFP__20251207__87CG36X__v1__HighRes__DrcongoConflict-1765273220.jpg?resize=1920%2C1440"
+      "title": "Israel Adesanya loses to Roman Kopylov on return to UFC Fight Night",
+      "summary": "Russia's Kopylov defeated Nigerian-New Zealander Adesanya 48-47, 49-46, 48-47 during the main event in Riyadh.",
+      "ts": 1796550877000,
+      "link": "https://www.aljazeera.com/sports/2026/12/6/israel-adesanya-loses-to-roman-kopylov-on-return-to-ufc-fight-night?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261206__D9M42ZY__v1__HighRes__MmaUfcSauMiddleweight-1796548561.jpg?resize=1920%2C1440"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Why are Israeli quadcopters dropping cigarettes on Gaza?",
-      "summary": "Israeli quadcopters are dropping cigarettes, coffee and lighters over Gaza alongside leaflets.",
-      "ts": 1796522438000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/why-are-israeli-quadcopters-dropping-cigarettes-on-gaza?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-01.56.51-1796522341.png?resize=1200%2C675"
+      "title": "Canada women crowned CONCACAF champions with 3-1 win over Jamaica",
+      "summary": "Hosts USA deafeated Mexico 3-1 in their third-place match.",
+      "ts": 1796549013000,
+      "link": "https://www.aljazeera.com/sports/2026/12/6/canada-women-crowned-concacaf-champions-with-3-1-win-over-jamaica?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b14f8640ec89-1796536420.jpg?resize=1920%2C1440"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "France to slash Russian tourist visas by half in 2027",
-      "summary": "Russian diplomats will also have to obtain French approval to travel from France to other Schengen countries.",
-      "ts": 1796520714000,
-      "link": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261205__D9KT2HK__v1__HighRes__EstoniaFranceDiplomacyNatoDefence-1796516725.jpg?resize=1920%2C1440"
+      "title": "OpenAI, Anthropic say speeding up efforts to upgrade encryption systems",
+      "summary": "The announcement comes after the companies said they had discovered weaknesses in existing systems.",
+      "ts": 1796548597000,
+      "link": "https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/08/2026-06-05T185337Z_1886587083_RC2UNLANZBNH_RTRMADP_3_ANTHROPIC-AI-1785901840.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "ts": 1796548343000,
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "ts": 1796548088000,
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "New Yorkers march to honour Chinese chef killed in subway attack",
-      "summary": "The fatal beating of Jacky Liang Jiecai has prompted calls for justice and accountability in New York.",
-      "ts": 1796519095000,
-      "link": "https://www.aljazeera.com/news/2026/12/6/new-yorkers-march-to-honour-chinese-chef-killed-in-subway-attack?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26339211700938-1796515135.jpg?resize=1200%2C675"
+      "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+      "summary": "Two journalists attended the execution of Fort Hood shooter Nidal Hasan, describing it as a 'surreal' near-silent event.",
+      "ts": 1796547839000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796547848.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Cars swept away as floods devastate Portugal’s Azores",
-      "summary": "Floodwaters swept cars through the streets of Portugal’s Sao Miguel Island after torrential rain battered the Azores.",
-      "ts": 1796516479000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/cars-swept-away-as-floods-devastate-portugals-azores?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-06-at-00.17.29-1796516353.png?resize=1200%2C675"
+      "title": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
+      "summary": "The racist depiction of St Nicholas's aide has long been a Dutch staple. That is now changing.",
+      "ts": 1796545695000,
+      "link": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP20341517060767-1796540001.jpg?resize=1920%2C1440"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Iran war live: IRGC says five tankers on fire; Hezbollah protests in Beirut",
-      "summary": "Hezbollah says its supporters will continue protests against decision to send a weapons case to country's highest court.",
-      "ts": 1796515200000,
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b14aa6264f0-1796516450_bad442-1796518274.jpg?resize=1200%2C630&quality=80"
+      "title": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
+      "summary": "The win, Benavidez's 27th by knockout, improves his professional career record to 33-0.",
+      "ts": 1796544896000,
+      "link": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b14fffbcd3f-1796538363.jpg?resize=1920%2C1440"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Full stop saves Palestine Action protester from ‘terrorism’ arrest",
-      "summary": "A UK police officer has told a protester that adding a full stop to a Palestine Action sign will prevent arrest.",
-      "ts": 1796514467000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/full-stop-saves-palestine-action-protester-from-terrorism-arrest?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796514434.jpg?resize=1919%2C1080&quality=80"
+      "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
+      "summary": "Mike Waltz says he will be a ‘fighter’ for President Donald Trump as he prepares to become new White House",
+      "ts": 1796544494000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796544422.jpg?resize=1620%2C1080&quality=80"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Bethlehem Christmas tree lights up during troubled times",
-      "summary": "Bethlehem lit its Christmas tree in Manger Square for a second year since suspending festivities during the Gaza war.",
-      "ts": 1796513985000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/bethlehem-christmas-tree-lights-up-during-troubled-times?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-23.36.27-1796513869.png?resize=1200%2C675"
+      "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+      "summary": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
+      "ts": 1796541307000,
+      "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261205__D9LM8ZA__v1__HighRes__FblEngUkrWomenWc2027-1796538892.jpg?resize=1920%2C1440"
     },
     {
       "source": "BBC World",
       "cat": "geo",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "ts": 1796512191000,
+      "ts": 1796527281000,
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "ts": 1796526285000,
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg"
     },
     {
       "source": "BBC World",
@@ -110,15 +137,6 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/05/mixpanel-header.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Greece tax site temporarily taken offline over cyber-attack",
-      "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
-      "ts": 1796501796000,
-      "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
@@ -135,15 +153,6 @@
       "ts": 1796497455000,
       "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Hezbollah says it is launching political movement to defend its existence",
-      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-      "ts": 1796496901000,
-      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg"
     },
     {
       "source": "The Hacker News",
@@ -171,15 +180,6 @@
       "ts": 1796491733000,
       "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Trump renames California forest after film star John Wayne",
-      "summary": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
-      "ts": 1796489978000,
-      "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/90f7/live/7c867550-f0cb-11f1-9105-71ad8febac3b.jpg"
     },
     {
       "source": "BleepingComputer",
