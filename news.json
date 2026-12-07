@@ -1,23 +1,122 @@
 {
-  "generated": "2026-12-06T18:56:25Z",
+  "generated": "2026-12-07T01:09:36Z",
   "items": [
     {
-      "source": "Al Jazeera",
+      "source": "BBC World",
       "cat": "geo",
-      "title": "Flash floods tear through villages in Indonesia’s Aceh",
-      "summary": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
-      "ts": 1796582904000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796582800.jpg?resize=1920%2C1080&quality=80"
+      "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+      "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
+      "ts": 1796604321000,
+      "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "Gabriel salvages point at Tottenham as Arsenal stumble again in title race",
-      "summary": "Mohammed Kudus's stunning volley gave Spurs the lead but Gabriel made it 1-1 with a 74th-minute header.",
-      "ts": 1796582337000,
-      "link": "https://www.aljazeera.com/sports/2026/12/6/gabriel-salvages-point-at-tottenham-as-arsenal-stumble-again-in-title-race?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15a448-1796580424_e45c64-1796582256.jpg?resize=1200%2C630&quality=80"
+      "title": "US military launches another boat strike in Caribbean Sea, killing two",
+      "summary": "The death toll from Donald Trump's boat-strike campaign has risen to nearly 250 since its launch in September 2025.",
+      "ts": 1796604011000,
+      "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26334735229933-1796603862.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
+      "summary": "Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.",
+      "ts": 1796601899000,
+      "link": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/20261201_135949-1796466912.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+      "summary": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
+      "ts": 1796601600000,
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+      "summary": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
+      "ts": 1796600933000,
+      "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15e925c14f-1796598053.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+      "summary": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
+      "ts": 1796600209000,
+      "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/rtrs-jet-1796592979.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+      "summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
+      "ts": 1796599716000,
+      "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15bdd4-1796586964.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "ts": 1796597026000,
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Qatar PM says Middle East security must come from within the region",
+      "summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
+      "ts": 1796595596000,
+      "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15b587ec82-1796584839.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
+      "summary": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
+      "ts": 1796594868000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-Gaza-Doha-pmfm-1796594822.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+      "summary": "An open-source honeypot called ArtexPot turns the tables on the ARTEX AI pentesting framework by exploiting a flaw in the platform to \"hack back\" and compromise the attacker's environment. [...]",
+      "ts": 1796592475000,
+      "link": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/artexpot.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Liberty Mutual investigates data breach after hackers email customers",
+      "summary": "Liberty Mutual is investigating a data breach involving a third-party vendor after a new data extortion group known as Redwire began emailing customers, claiming to have stolen and leaked their personal information. [...]",
+      "ts": 1796590890000,
+      "link": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/liberty-header.jpg"
+    },
+    {
+      "source": "RNZ World",
+      "cat": "geo",
+      "title": "SkyCity enters agreement with Australian authorities after independent review",
+      "summary": "SkyCity will pay a fine of AUD$21 million (NZD$25.6m) in three equal instalments",
+      "ts": 1796589766000,
+      "link": "https://www.rnz.co.nz/news/business/3060275/skycity-enters-agreement-with-australian-authorities-after-independent-review",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--USaPN-NO--/t_tohu-badge-facebook/f_auto/q_auto/4N3TQ0Y_copyright_image_212433"
     },
     {
       "source": "BleepingComputer",
@@ -27,15 +126,6 @@
       "ts": 1796582209000,
       "link": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/principal.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Why are right-wing parties winning more votes in Europe?",
-      "summary": "Vote share for right-wing parties is on the rise across the European Union.",
-      "ts": 1796581505000,
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AFP__20261129__D8ZC7BR__v1__MidRes__SpainElectionPoliticsVote-1796578602.jpg?resize=1200%2C630"
     },
     {
       "source": "RNZ World",
@@ -50,19 +140,10 @@
       "source": "BBC World",
       "cat": "geo",
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "Schumer, who first won election to public office in 1974, said on Sunday that \"this is where I pass the baton\".",
+      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
       "ts": 1796580164000,
       "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f40/live/6929d060-f1a2-11f1-b840-d5fc1d3f36fd.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Iran grants women motorcycle licences, requires hijab",
-      "summary": "Female officers and instructors to train and test women for new licenses.",
-      "ts": 1796580011000,
-      "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T163641Z_1242752988_RC2C2PAKDTY5_RTRMADP_3_IRAN-WOMEN-MOTORCYCLE-1-1796576335.jpg?resize=1920%2C1440"
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg"
     },
     {
       "source": "BleepingComputer",
@@ -77,28 +158,10 @@
       "source": "BBC World",
       "cat": "geo",
       "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+      "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
       "ts": 1796577489000,
       "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d73/live/01c5a560-f194-11f1-b30f-27f96ceff6c8.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Dozens killed in attacks in Nigerian plateau, local group says",
-      "summary": "Violence has spread across at least 11 villages, leaving houses destroyed and residents fleeing their homes.",
-      "ts": 1796577488000,
-      "link": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61a8/live/8919c840-f197-11f1-b689-afaf8beccd4b.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "US Senator Chuck Schumer announces his retirement after 2028 election",
-      "summary": "The Democrat from New York was elected majority leader last week, despite a challenge from the progressive wing.",
-      "ts": 1796575787000,
-      "link": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b157bb7e4a7-1796570039.jpg?resize=1920%2C1440"
     },
     {
       "source": "BBC World",
@@ -119,33 +182,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg"
     },
     {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Commission says Manchester City officials misled inquiry into club finances",
-      "summary": "Premier League releases commission's full decision weeks after club found guilty of 114 breaches of financial rules.",
-      "ts": 1796575403000,
-      "link": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b158f67c3-1796575079_ebb631-1796575360.jpg?resize=1200%2C630&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Iran’s ski resort where you can hit the slopes before work",
-      "summary": "Just a 40-minute cable car ride from Tehran, skiers are hitting the slopes nearly 4,000 metres above sea level.",
-      "ts": 1796575245000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/irans-ski-resort-where-you-can-hit-the-slopes-before-work?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796575136.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
-      "summary": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
-      "ts": 1796574909000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796574675.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "Monash IVF data breach exposes fertility, patient data",
@@ -157,29 +193,20 @@
     {
       "source": "BBC World",
       "cat": "geo",
+      "title": "One year on from Bondi Beach shooting, Australia remembers",
+      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
+      "ts": 1796562265000,
+      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
       "title": "Hamas military chief killed in overnight Gaza strike",
       "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
       "ts": 1796559422000,
       "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-      "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-      "ts": 1796554278000,
-      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c88/live/2eb74670-f165-11f1-8477-69f8b8f099c0.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "'Cutting contact with my family was devastating, but I found peace'",
-      "summary": "Some young people in Africa are moving away from the traditional view of family life and becoming more individualistic.",
-      "ts": 1796547509000,
-      "link": "https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ea33/live/50c52980-efdf-11f1-a14b-41252eb5a417.jpg"
     },
     {
       "source": "BleepingComputer",
@@ -209,15 +236,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPGC5J3robxK_XGzjjg2Kmwcd2ZqzrYhoHpQkoRNe2xgvoECDk4_tj7z4Fvz0EdCWsWP_M8B7bea-e6Bw9QPk64SUwYU6ROjeTB-16fW5yyvgkiBki51w6g1i6Jz2iUE2r9QGvXKjyka9sWrgX3WMPuqpBYq1zMk9XPMGNL0ivjWLgyE4-24Zrwy93gc8/s1600/open-ai.jpg"
     },
     {
-      "source": "RNZ World",
-      "cat": "geo",
-      "title": "World misses chance to rein in lethal weapons technology",
-      "summary": "New Zealand and six other nations co-sponsored a proposed new protocol with prohibitions and regulations on autonomous weapons, but their efforts fell short.",
-      "ts": 1796492591000,
-      "link": "https://www.rnz.co.nz/news/world/3036413/world-misses-chance-to-rein-in-lethal-weapons-technology",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--OSvnU-Bu--/t_tohu-badge-facebook/f_auto/q_auto/4JKRLX6_original_jpg"
-    },
-    {
       "source": "The Hacker News",
       "cat": "cyber",
       "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
@@ -234,15 +252,6 @@
       "ts": 1796483115000,
       "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "CTM360: Fake Google Play and App Store pages push casino scams",
-      "summary": "[...]",
-      "ts": 1796479819000,
-      "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
-      "image": "https://www.bleepstatic.com/content/posts/2026/12/04/ctm360-famebait.jpg"
     },
     {
       "source": "The Hacker News",
@@ -297,15 +306,6 @@
       "ts": 1796449869000,
       "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "G.SKILL website hacked to distribute malware in software downloads",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-      "ts": 1796421402000,
-      "link": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/g.skill-header.jpg"
     },
     {
       "source": "Ars Technica",
