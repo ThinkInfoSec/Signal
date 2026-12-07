@@ -1,6 +1,177 @@
 {
-  "generated": "2026-12-07T01:09:36Z",
+  "generated": "2026-12-07T09:59:01Z",
   "items": [
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Japan’s biggest IPO of 2026 suspended after cyberattack",
+      "summary": "WHI Holdings postpones listing on Tokyo Stock Exchange following data breach.",
+      "ts": 1796636205000,
+      "link": "https://www.aljazeera.com/economy/2026/12/7/japans-biggest-ipo-of-2026-suspended-after-cyberattack?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26230077681365-1-1796627617_177578-1796632450.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Eisenkot says he has formed a government to replace Netanyahu as Israeli PM",
+      "summary": "The former military chief said he had no choice but to form an \"emergency government\" before continuing negotiations to broaden his coalition.",
+      "ts": 1796636092000,
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "ts": 1796636057000,
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "South Korea’s LG battery plants hit by cyberattack: What we know",
+      "summary": "The incident comes amid a wave of global attacks as AI advances increase vulnerabilities worldwide.",
+      "ts": 1796635659000,
+      "link": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b1662552d3d4-1796629077.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+      "ts": 1796635658000,
+      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
+      "summary": "FIFA presidential candidate Philippe Diallo vows to restore trust and transparency as he challenges Gianni Infantino.",
+      "ts": 1796635222000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796635166.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
+      "summary": "Gaza has been inundated with heavy rain again, leading to camps and tents being flooded.",
+      "ts": 1796635005000,
+      "link": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/873A9754-copy-1796631667.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Nepal flood survivors wait for aid as winter sets in",
+      "summary": "Nearly 33,000 people were affected and about 7,500 homes were damaged or destroyed in August's devastating flood.",
+      "ts": 1796634746000,
+      "link": "https://www.aljazeera.com/news/2026/12/7/nepal-flood-survivors-wait-for-aid-as-winter-sets-in?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/10/afp_6abf22069774-1790910982.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
+      "summary": "Human Rights Watch Emirates in RSF crimes in Sudan war; Abu Dhabi has long denied involvement in the conflict.",
+      "ts": 1796633639000,
+      "link": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6afb596b6410f-1794857323.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "‘Eisenkot’s new government will be more stable than people think’",
+      "summary": "Here’s why Dan Perry believes a new Israeli government will be far more stable than people think.",
+      "ts": 1796633495000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkots-new-government-will-be-more-stable-than-people?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796633412.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+      "ts": 1796632630000,
+      "link": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e2/live/97c73750-f210-11f1-aa37-a9310bdd8731.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Microsoft warns of Exchange Server zero-day exploited in attacks",
+      "summary": "On Sunday, Microsoft shared mitigations for a critical-severity Exchange Server zero-day flaw exploited in cross-site scripting (XSS) attacks targeting Outlook Web Access (OWA) users. [...]",
+      "ts": 1796632241000,
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/19/0_Microsoft_Exchange_Server.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka. Targets of the spea",
+      "ts": 1796632090000,
+      "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "US military attacks LPG tanker in Gulf of Oman",
+      "summary": "The US says it ‘disabled’ a ship in the Gulf of Oman.",
+      "ts": 1796630855000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-military-attacks-lpg-tanker-in-gulf-of-oman?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796630826.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "ts": 1796629317000,
+      "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "ts": 1796629155000,
+      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
+      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions a",
+      "ts": 1796624181000,
+      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
+      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high ",
+      "ts": 1796622134000,
+      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "ts": 1796617500000,
+      "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7dff/live/17848fb0-f1ee-11f1-8a6a-99a06e0f920d.png"
+    },
     {
       "source": "BBC World",
       "cat": "geo",
@@ -9,87 +180,6 @@
       "ts": 1796604321000,
       "link": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "US military launches another boat strike in Caribbean Sea, killing two",
-      "summary": "The death toll from Donald Trump's boat-strike campaign has risen to nearly 250 since its launch in September 2025.",
-      "ts": 1796604011000,
-      "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26334735229933-1796603862.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Justice on wheels: Inside Harare’s new mobile courtroom",
-      "summary": "Mobile courtrooms bring justice closer to Zimbabwe’s underserved communities.",
-      "ts": 1796601899000,
-      "link": "https://www.aljazeera.com/news/2026/12/7/justice-on-wheels-inside-harares-new-mobile-courtroom?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/20261201_135949-1796466912.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
-      "summary": "US military says the fighter jet was shot down due to 'incorrect targeting' by another US aircraft.",
-      "ts": 1796601600000,
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b146fd648-1796501462.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Traveller returning from DRC tested for possible Ebola in Australia",
-      "summary": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
-      "ts": 1796600933000,
-      "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15e925c14f-1796598053.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-      "summary": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
-      "ts": 1796600209000,
-      "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/rtrs-jet-1796592979.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-      "summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
-      "ts": 1796599716000,
-      "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b15bdd4-1796586964.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-      "ts": 1796597026000,
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Qatar PM says Middle East security must come from within the region",
-      "summary": "Sheikh Mohammed says restoring Palestinians' rights is key to regional stability and normalisation with Israel.",
-      "ts": 1796595596000,
-      "link": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b15b587ec82-1796584839.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Qatar’s PM says ending violence against Palestinians is a priority",
-      "summary": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
-      "ts": 1796594868000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/wide-thumb-Gaza-Doha-pmfm-1796594822.jpg?resize=1920%2C1080&quality=80"
     },
     {
       "source": "BleepingComputer",
@@ -137,15 +227,6 @@
       "image": "https://media.rnztools.nz/rnz/image/upload/s--DtJ1_vUO--/t_tohu-badge-facebook/f_auto/q_auto/4JE5LJZ_cnn_L19jb21wb25lbnRzL2ltYWdlL2luc3RhbmNlcy9jbXgzNmZ1ajEwMDA0M2I2dDhmMWR6OWgx_L19jb21wb25lbnRzL2FydGljbGUvaW5zdGFuY2VzL2Ntd3Y3MGhnZzAwMHkyOXA2Mm81azh3ZGk_JPG"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-      "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
-      "ts": 1796580164000,
-      "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "FBI urges automated defenses against AI-powered cyberattacks",
@@ -157,29 +238,11 @@
     {
       "source": "BBC World",
       "cat": "geo",
-      "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-      "summary": "Le Pen, a one-time ally of Meloni, met privately with the Italian prime minister before the event.",
-      "ts": 1796577489000,
-      "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d73/live/01c5a560-f194-11f1-b30f-27f96ceff6c8.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
       "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
       "summary": "Tehran has launched a programme allowing women to receive a motorcycle licence - with conditions from police.",
       "ts": 1796575542000,
       "link": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35ff/live/0ed2dac0-f185-11f1-b8ec-f71800d56289.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-      "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-      "ts": 1796575533000,
-      "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb22/live/9f236e40-f190-11f1-9579-391855c56e75.jpg"
     },
     {
       "source": "BleepingComputer",
@@ -191,24 +254,6 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/monash.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "One year on from Bondi Beach shooting, Australia remembers",
-      "summary": "Thousands of people gathered at Bondi Beach in Sydney during the Jewish festival of Hanukkah.",
-      "ts": 1796562265000,
-      "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e2d/live/0d7dc120-f17c-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Hamas military chief killed in overnight Gaza strike",
-      "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "ts": 1796559422000,
-      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "Mixpanel discloses new security breach impacting customers",
@@ -216,15 +261,6 @@
       "ts": 1796502810000,
       "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/05/mixpanel-header.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-      "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-      "ts": 1796498951000,
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2022/05/12/ai-cybersecurity-hacker.jpg"
     },
     {
       "source": "The Hacker News",
@@ -243,15 +279,6 @@
       "ts": 1796491733000,
       "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiY4OONl7PoCaw_4ZU7ft1xIr3ZQ4e1Xzbw4vigJ9jlY_IVIuqX1R4E2WCwnJdSuL6x4v8rfx9r3OQ7AqXJB1cpPd3LyoGhv2eNbO7oDkgTfUbLtO7DKKloy42hRX36XOIrRfcpfOor86dKMbLA9XL8Hiu4RjBPeMS4dQJ22Db78KSZqy9xOe8eOtINGw4/s1600/fbi-ai.png"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "GL.iNet admits using reverse shells on routers during breach response",
-      "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-      "ts": 1796483115000,
-      "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/22/routers-kvms.jpg"
     },
     {
       "source": "The Hacker News",
@@ -290,24 +317,6 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill"
     },
     {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-      "summary": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob, was available on the app marketplace un",
-      "ts": 1796450122000,
-      "link": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities (KEV) catalog, giving federal agencies time till December 7, 2026, to patch them",
-      "ts": 1796449869000,
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png"
-    },
-    {
       "source": "Ars Technica",
       "cat": "ai",
       "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
@@ -324,15 +333,6 @@
       "ts": 1796413719000,
       "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-      "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, supports more than 50 commands, according to a detailed technical report published ",
-      "ts": 1796400971000,
-      "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png"
     },
     {
       "source": "OpenAI",
