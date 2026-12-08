@@ -1,14 +1,203 @@
 {
-  "generated": "2026-12-07T23:47:29Z",
+  "generated": "2026-12-08T08:42:21Z",
   "items": [
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Woolworths shuts down website, online shopping after new breach",
+      "summary": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
+      "ts": 1796719120000,
+      "link": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/04/Woolworths.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Germany facing watershed as far-right AfD nears real power for first time",
+      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
+      "ts": 1796718645000,
+      "link": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3c8/live/831acff0-f2de-11f1-99a1-253766e7ad8b.jpg"
+    },
     {
       "source": "Al Jazeera",
       "cat": "geo",
-      "title": "More than 100 states pledge to uphold rules of war at Jordan conference",
-      "summary": "Myanmar and Israel are not among the 133 signatories of a declaration on upholding the rules of war.",
-      "ts": 1796686136000,
-      "link": "https://www.aljazeera.com/news/2026/12/7/more-than-100-states-pledge-to-uphold-rules-of-war-at-jordan-conference?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b172ccd-1796680909.jpg?resize=1920%2C1440"
+      "title": "Brazil proposes tax on Big Tech companies",
+      "summary": "President Lula da Silva’s government aims to address fiscal concerns by generating revenue, cuts and savings.",
+      "ts": 1796718643000,
+      "link": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b17aee619-1796714214.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+      "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+      "ts": 1796717054000,
+      "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Afghanistan says at least three soldiers killed in Pakistani strike",
+      "summary": "A Pakistani air strike in Afghanistan’s Nimroz province on Monday has killed at least three soldiers, Kabul says.",
+      "ts": 1796716847000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/afghanistan-says-at-least-three-soldiers-killed-in-pakistani-strike?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/8_12_Afghanistan_Pakistan-air-strike-killed-three-soldiers_WIDE-THUMB-1796716823.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+      "summary": "More than 60 people were killed when student protests turned violent last week.",
+      "ts": 1796716291000,
+      "link": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b102e954f1a-1796222613.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Gunmen storm hospital in bid to free suspected Brazilian crime boss",
+      "summary": "Bolivian police repelled the raid by around 32 gunmen, in which two security guards were injured.",
+      "ts": 1796716211000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796716205.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more inf",
+      "ts": 1796715882000,
+      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Fortra revokes all Cobalt Strike license keys after cyberattack",
+      "summary": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
+      "ts": 1796715369000,
+      "link": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/Fortra.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Palestine Weekly: Eisenkot announces new coalition, amid settler pogroms",
+      "summary": "Gadi Eisenkot's move towards forming a government has raised more questions than answers about Israel's future.",
+      "ts": 1796714915000,
+      "link": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b179f7298-1796710258.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Attacks on water systems are now a common feature of war",
+      "summary": "Urgent action is needed to uphold international law and stop the targeting of water infrastructure in war.",
+      "ts": 1796712413000,
+      "link": "https://www.aljazeera.com/opinions/2026/12/8/attacks-on-water-systems-are-now-a-common-feature-of-war?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/2025-10-04T052550Z_382744733_RC2R4HA939I2_RTRMADP_3_ISRAEL-PALESTINIANS-GAZA-TRUMP-1796712226_43bf46-1796712286.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "California sentences Park Fire arsonist to 34 years to life in prison",
+      "summary": "Judge hands down one of the harshest sentences in a state wildfire arson case under three-strikes law.",
+      "ts": 1796711888000,
+      "link": "https://www.aljazeera.com/news/2026/12/8/california-sentences-park-fire-arsonist-to-34-years-to-life-in-prison?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b177c2ad716f-1796701226.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Australian man arrested on suspicion of spying for China",
+      "summary": "Australian police have arrested a 40-year-old man accused of spying for China’s Ministry of State Security.",
+      "ts": 1796711838000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/australian-man-arrested-on-suspicion-of-spying-for-china?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796711789.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a sp",
+      "ts": 1796710257000,
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Two years after Assad, optimism gives way to realism in Syria",
+      "summary": "It may be more stable and secure, but many Syrians say life is now harder than it was under the Assads.",
+      "ts": 1796709195000,
+      "link": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb68/live/a2a83470-f2de-11f1-a094-5fdc692f3e33.jpg"
+    },
+    {
+      "source": "RNZ World",
+      "cat": "geo",
+      "title": "Behind the NZ-developed software that cracked an unsolved Ted Bundy murder",
+      "summary": "The 1974 killing of Utah teen Melissa Ann Smith was long suspected to be Bundy’s work, but messy DNA evidence had investigators stumped until now.",
+      "ts": 1796706335000,
+      "link": "https://www.rnz.co.nz/news/science-and-technology/3094033/behind-the-nz-developed-software-that-cracked-an-unsolved-ted-bundy-murder",
+      "image": "https://media.rnztools.nz/rnz/image/upload/s--2URM1F6n--/t_tohu-badge-facebook/f_auto/q_auto/4OR7ELK_gallery_image_29248"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+      "summary": "Global and Ethiopian athletics bodies mourned her \"tragic death\", the cause and circumstances of which have not been confirmed.",
+      "ts": 1796706020000,
+      "link": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ed/live/89169aa0-f2ad-11f1-b68f-dbee3135a29e.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "North Koreans told to use app to donate for warships",
+      "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
+      "ts": 1796703573000,
+      "link": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Indigenous deaths in custody jump to record level in Australia",
+      "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
+      "ts": 1796696925000,
+      "link": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5404/live/12f746b0-f2af-11f1-b68f-dbee3135a29e.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "AARP takes systems offline over AI-related security concerns",
+      "summary": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+      "ts": 1796693153000,
+      "link": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/aarp.jpg"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+      "summary": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
+      "ts": 1796692169000,
+      "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d6fd/live/a36955a0-f29e-11f1-9170-a97d37364e7d.jpg"
+    },
+    {
+      "source": "Hugging Face",
+      "cat": "ai",
+      "title": "Post-quantum SSH on the Hub",
+      "summary": "",
+      "ts": 1796688000000,
+      "link": "https://huggingface.co/blog/ssh-post-quantum",
+      "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png"
     },
     {
       "source": "NVIDIA",
@@ -18,24 +207,6 @@
       "ts": 1796684746000,
       "link": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/26gtc-dc-dc61328-rrb-2-reindustrializing-america-advanced-semiconductors_DAN16502-1-scaled.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Trump threatens Ukraine aid, military shift over budget row with Democrats",
-      "summary": "Democrats have suggested they will seek to withhold funding for the Iran war in upcoming budget negotiations.",
-      "ts": 1796684390000,
-      "link": "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b171071542b-1796673649.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "What does Chuck Schumer’s retirement in 2028 mean for Democrats?",
-      "summary": "The 76-year-old's announcement comes weeks after he helped lead a historic victory in congressional elections.",
-      "ts": 1796682786000,
-      "link": "https://www.aljazeera.com/news/2026/12/7/what-does-chuck-schumers-retirement-in-2028-mean-for-democrats?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b171b90a8d5-1796676496.jpg?resize=1920%2C1440"
     },
     {
       "source": "BleepingComputer",
@@ -74,69 +245,6 @@
       "image": "https://media.rnztools.nz/rnz/image/upload/s--vwQzPRHW--/t_tohu-badge-facebook/f_auto/q_auto/4JDY77T_AFP__20261202__D9B99UN__v1__HighRes__TheHollywoodReporterSAnnualWomenInEntertainment_jpg"
     },
     {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Lebanese army fires tear gas at Hezbollah supporters",
-      "summary": "The Lebanese army fired tear gas at protesters in Martyrs’ Square after they blocked a road.",
-      "ts": 1796681172000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/lebanese-army-fires-tear-gas-at-hezbollah-supporters?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796681128.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Nvidia investor sues board for damage caused by rehiring Huang",
-      "summary": "Lawsuit also alleges Huang breached his fiduciary duties by concealing his relationship with Alice Huang.",
-      "ts": 1796680582000,
-      "link": "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b11ac03740e-1796320259.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Thousands protest election rules that ‘favour the ruling party’ in Mexico",
-      "summary": "Thousands took to the streets of Mexico City and other cities in a nationwide protest against electoral rules.",
-      "ts": 1796680450000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/thousands-protest-election-rules-that-favour-the-ruling-party-in-mexico?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796680288.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-      "ts": 1796678190000,
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
-      "summary": "An Israeli cruise ship carrying around 1,500 tourists was met with rival chants and protests in Catania, Italy.",
-      "ts": 1796678042000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796677953.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
-      "summary": "A political and legal battle is playing out on the streets of Beirut as Lebanon seeks to end Hezbollah's influence.",
-      "ts": 1796677898000,
-      "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b160dffacbf-1796607487.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "White House uses $300m in settlement funds for Trump's DC projects",
-      "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
-      "ts": 1796677149000,
-      "link": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35c3/live/f12802f0-f276-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "LG Energy Solution cyberattack disrupts global production",
@@ -144,15 +252,6 @@
       "ts": 1796675440000,
       "link": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/LG.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "What we know about New York subway killing of chef Liang Jie Cai",
-      "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-      "ts": 1796673894000,
-      "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg"
     },
     {
       "source": "Ars Technica",
@@ -236,15 +335,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "ts": 1796656867000,
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
       "source": "BleepingComputer",
       "cat": "cyber",
       "title": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
@@ -252,15 +342,6 @@
       "ts": 1796655610000,
       "link": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
       "image": "https://www.bleepstatic.com/content/posts/2026/12/07/gaming-consoles.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "DoorDash hack allegedly exposed 274 million email addresses",
-      "summary": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-      "ts": 1796655102000,
-      "link": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/doordash.jpg"
     },
     {
       "source": "Ars Technica",
@@ -281,24 +362,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-      "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-      "ts": 1796651005000,
-      "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fcd/live/b184ff50-f243-11f1-9dd6-fbf6818d6ef3.jpg"
-    },
-    {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
-      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
-      "ts": 1796649026000,
-      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
       "source": "The Hacker News",
       "cat": "cyber",
       "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
@@ -306,15 +369,6 @@
       "ts": 1796648186000,
       "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "TeamViewer urges customers to patch max severity RCE chain",
-      "summary": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-      "ts": 1796646102000,
-      "link": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/TeamViewer-headpic.jpg"
     },
     {
       "source": "The Hacker News",
@@ -326,24 +380,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCIbQrnxPMbVpUCRJtTx5XC1DQX3pbfh22jXqOiLVomD-1nvl6fwVjv_pxjnHzR635ZDS0LxFa947XyvW67cce8MelPRdpzOAqYYuP23VGgCM6pATplgD0s815FDZoUFEGjbaGHxDkZ_I5_kS-P6BYpohyBhFgyOYdOXDX4dkKGFb2fsx0pKEgYj_6w0jj/s1600/nso-group.jpg"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Search for MH370 plane which vanished 12 years ago resumes as families cling to hope",
-      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
-      "ts": 1796642926000,
-      "link": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "NRG Energy discloses data breach exposing customer information",
-      "summary": "Fortune 500 company NRG Energy has disclosed a data breach after attackers stole the personal information of an unknown number of customers. [...]",
-      "ts": 1796642307000,
-      "link": "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/nrg--energy-headpic.jpg"
-    },
-    {
       "source": "The Hacker News",
       "cat": "cyber",
       "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
@@ -351,24 +387,6 @@
       "ts": 1796632090000,
       "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions a",
-      "ts": 1796624181000,
-      "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg"
-    },
-    {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned",
-      "summary": "Apache has disclosed details of a critical unpatched flaw in Submarine, an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817, carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high ",
-      "ts": 1796622134000,
-      "link": "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEOYtA9hgpCmluUuNpVZ1BvJGwDA-6RvMxtB9yUlKuFOVFkESHPVODpLSzMc0fGdKn8jO_xLj9s2xEesqlboju6QJoEohooEYPa-XUMLxYKCc11cAcF7NI19mtmIgjvGvwZiKT632uTbWMoDAOS14dYWjyMR_f20yawooClO456GvIuxYFSKZphr3pfIiH/s1600/apache-submarine.png"
     },
     {
       "source": "Hugging Face",
@@ -648,15 +666,6 @@
       "ts": 1796144309000,
       "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
       "image": "https://lh3.googleusercontent.com/ekkQ6Btl85pQ3igeIjWSa4QxXw_zZDmP_UCzT1wPNQvevAb7eyrgl2BEeUK31HvN0ElX1H8kiDADcz26CslS_kvoa3t30JLB9fGhxL3eOk5wQ7pV3g=w528-h297-n-nu-rw-lo"
-    },
-    {
-      "source": "Hugging Face",
-      "cat": "ai",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "summary": "",
-      "ts": 1796140226000,
-      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
-      "image": "https://cdn-uploads.huggingface.co/production/uploads/648aad9d4b0743d63f8b4c7f/OFJ9xeeZWJLjyj_G7Gh2e.png"
     },
     {
       "source": "Google AI",
