@@ -1,6 +1,132 @@
 {
-  "generated": "2026-12-08T20:57:58Z",
+  "generated": "2026-12-09T05:38:38Z",
   "items": [
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Nancy Pelosi bids farewell to the House",
+      "summary": "Nancy Pelosi has delivered her farewell address after spending nearly 40 years in Congress.",
+      "ts": 1796792869000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/nancy-pelosi-bids-farewell-to-the-house?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796792749.jpg?resize=1620%2C1080&quality=80"
+    },
+    {
+      "source": "The Hacker News",
+      "cat": "cyber",
+      "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+      "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit using Claude to develop novel or improved methods to break wid",
+      "ts": 1796791958000,
+      "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "EU set to unveil ‘kill switch’ in case of trade war with China",
+      "summary": "Brussels readies faster import bans and supply chain rules to cut reliance on China.",
+      "ts": 1796791503000,
+      "link": "https://www.aljazeera.com/news/2026/12/9/eu-set-to-unveil-kill-switch-in-case-of-trade-war-with-china?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2025/07/2025-07-06T084220Z_1404828354_RC2VGFA3YAFX_RTRMADP_3_EUROPE-CHINA-TRADE-MEDICAL-1753243436.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Protests hit Canada over bill to speed major projects",
+      "summary": "Prime Minister Carney says legislation is essential to improve Canada's economic sovereignty against US tariffs.",
+      "ts": 1796790318000,
+      "link": "https://www.aljazeera.com/news/2026/12/9/protests-hit-canada-over-bill-to-speed-major-projects?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b8d9b88a-1796782297.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+      "summary": "Microsoft's second-ranking executive calls for ‘bolder approach’ to AI regulation, ‘comprehensive’ federal legislation.",
+      "ts": 1796785264000,
+      "link": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP25289774647314-1796775155_5e1738-1796780510.jpg?resize=1200%2C630&quality=80"
+    },
+    {
+      "source": "BBC World",
+      "cat": "geo",
+      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
+      "ts": 1796784875000,
+      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+      "summary": "Republicans have largely backed the requirements, while advocacy groups warn they could disenfranchise eligible voters.",
+      "ts": 1796782081000,
+      "link": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b18b766a7f7-1796781926.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+      "summary": "The Treasury Department targets shipping companies, individuals and two tankers as part of Operation Economic Outcast.",
+      "ts": 1796781772000,
+      "link": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b181caad81b-1796742314.jpg?resize=1920%2C1440"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+      "summary": "The Houthis warned people to evacuate Kingdom Tower, calling it a 'legitimate target' ahead of Riyadh strike.",
+      "ts": 1796781752000,
+      "link": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b18ba67-1796782695.jpg?resize=1920%2C1356"
+    },
+    {
+      "source": "Al Jazeera",
+      "cat": "geo",
+      "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
+      "summary": "Bolivia has expelled alleged Brazilian crime boss Engir Junior de Almeida Maia a day after a brazen hospital shootout.",
+      "ts": 1796781343000,
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796781315.jpg?resize=1920%2C1080&quality=80"
+    },
+    {
+      "source": "Krebs on Security",
+      "cat": "cyber",
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange S",
+      "ts": 1796776934000,
+      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "image": "https://krebsonsecurity.com/wp-content/uploads/2026/12/ss-awstoys.png"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+      "summary": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in elliptic curve cryptography (ECC). [...]",
+      "ts": 1796770617000,
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+      "summary": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+      "ts": 1796768769000,
+      "link": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/robot-hacker.jpg"
+    },
+    {
+      "source": "BleepingComputer",
+      "cat": "cyber",
+      "title": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+      "summary": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+      "ts": 1796766955000,
+      "link": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/agco.jpg"
+    },
     {
       "source": "BleepingComputer",
       "cat": "cyber",
@@ -9,42 +135,6 @@
       "ts": 1796763348000,
       "link": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/09/03/wordpress.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Carney silent on attending Modi’s Toronto rally amid Sikh-Canadian concerns",
-      "summary": "Canada's Sikh community condemns Modi's visit, calling Carney's diplomatic approach a betrayal of fundamental rights.",
-      "ts": 1796761998000,
-      "link": "https://www.aljazeera.com/economy/2026/12/8/carney-silent-on-attending-modis-toronto-rally-amid-sikh-canadian-concerns?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185819-1796757529.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Can Qatar still mediate after Iran’s attack on its LNG carrier?",
-      "summary": "After Iran's attack on Qatar’s LNG carrier, analyst Abdulla Al-Otaibi warns hardliners are gaining.",
-      "ts": 1796761923000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796761848.jpg?resize=1920%2C1080&quality=80"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Hezbollah urges nationwide strike in Lebanon over explosives case",
-      "summary": "The group calls for protests on Wednesday after President Joseph Aoun says there is ‘no going back’ on court decision.",
-      "ts": 1796761758000,
-      "link": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b185684-1796757124.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Jewish student disrupts AfD vote in German state parliament",
-      "summary": "The president of the Jewish Students' Union of Germany, disrupted the vote to elect the state premier of Saxony-Anhalt.",
-      "ts": 1796761239000,
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/jewish-student-disrupts-afd-vote-in-german-state-parliament?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/image-1796761205.jpg?resize=1620%2C1080&quality=80"
     },
     {
       "source": "Hugging Face",
@@ -74,15 +164,6 @@
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Amazon-delivery-robot-1152x648.jpeg"
     },
     {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes",
-      "summary": "Mamdani proposes tax hikes on millionaires and businesses to fund universal childcare and free buses in New York City.",
-      "ts": 1796759470000,
-      "link": "https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b182ed5-1796746965.jpg?resize=1920%2C1440"
-    },
-    {
       "source": "Ars Technica",
       "cat": "ai",
       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
@@ -90,15 +171,6 @@
       "ts": 1796759087000,
       "link": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "What are Trump’s third-country deportations, and are they legal?",
-      "summary": "In a class action lawsuit, the Supreme Court will hear arguments Wednesday on the process of third-country deportations.",
-      "ts": 1796758758000,
-      "link": "https://www.aljazeera.com/news/2026/12/8/what-are-trumps-third-country-deportations-and-are-they-legal?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b183f68-1796751208.jpg?resize=1920%2C1440"
     },
     {
       "source": "BleepingComputer",
@@ -119,15 +191,6 @@
       "image": "https://media.rnztools.nz/rnz/image/upload/s--pc8Kgxj8--/t_tohu-badge-facebook/f_auto/q_auto/4JDXBDO_SINGLE_USE_ABC_Dr_Simon_Gordon_avif"
     },
     {
-      "source": "BBC World",
-      "cat": "geo",
-      "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
-      "summary": "She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire.",
-      "ts": 1796758266000,
-      "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a97e/live/860b8f00-f325-11f1-99b6-a35a62fa4264.jpg"
-    },
-    {
       "source": "Ars Technica",
       "cat": "ai",
       "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
@@ -144,24 +207,6 @@
       "ts": 1796757356000,
       "link": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "Syrians celebrate two years since ouster of Assad dynasty",
-      "summary": "Syrians face poverty as international promises of investment remain unfulfilled.",
-      "ts": 1796756928000,
-      "link": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b1857734078-1796757363.jpg?resize=1920%2C1440"
-    },
-    {
-      "source": "Al Jazeera",
-      "cat": "geo",
-      "title": "US surveillance agency pledges to work with AI firms against foreign actors",
-      "summary": "The US National Security Agency has downplayed reports that it is seeking restrictions on AI cryptography research.",
-      "ts": 1796756797000,
-      "link": "https://www.aljazeera.com/news/2026/12/8/us-surveillance-agency-pledges-to-work-with-ai-firms-against-foreign-actors?traffic_source=rss",
-      "image": "https://www.aljazeera.com/wp-content/uploads/2021/09/AP21222645872584.jpg?resize=1920%2C1440"
     },
     {
       "source": "BleepingComputer",
@@ -190,13 +235,13 @@
       "image": "https://www.bleepstatic.com/content/hl-images/2026/05/18/Apple.jpg"
     },
     {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-      "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-      "ts": 1796755262000,
-      "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2023/02/13/0_Windows_11.jpg"
+      "source": "OpenAI",
+      "cat": "ai",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "ts": 1796752800000,
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/3CVU88rLjMFTtBOWozIHvQ/1b46d9532542cbe2c7d68a33cef7df8c/vulnerability-response-with-ai-social.png?w=1600&h=900&fit=fill"
     },
     {
       "source": "Ars Technica",
@@ -271,15 +316,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"
     },
     {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-      "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-      "ts": 1796748084000,
-      "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/nestle-header.jpg"
-    },
-    {
       "source": "The Hacker News",
       "cat": "cyber",
       "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
@@ -305,15 +341,6 @@
       "ts": 1796742992000,
       "link": "https://www.bbc.co.uk/news/articles/cr930x87qz7go?at_medium=RSS&at_campaign=rss",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cf13/live/c06ea4b0-f317-11f1-88b9-059a8c8889e3.jpg"
-    },
-    {
-      "source": "BleepingComputer",
-      "cat": "cyber",
-      "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-      "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
-      "ts": 1796742071000,
-      "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/06/shield-zero-day.jpg"
     },
     {
       "source": "Ars Technica",
@@ -397,20 +424,11 @@
       "image": "https://images.ctfassets.net/kftzwdyauwt9/wGvW7AaxivnlRvLvZU7CE/146fd791b18b52b67dbb0a3692357a72/square.png?w=1600&h=900&fit=fill"
     },
     {
-      "source": "The Hacker News",
-      "cat": "cyber",
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more inf",
-      "ts": 1796715882000,
-      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png"
-    },
-    {
       "source": "RNZ World",
       "cat": "geo",
       "title": "Behind the NZ-developed software that cracked an unsolved Ted Bundy murder",
       "summary": "The 1974 killing of Utah teen Melissa Ann Smith was long suspected to be Bundy’s work, but messy DNA evidence had investigators stumped until now.",
-      "ts": 1796706335000,
+      "ts": 1796706300000,
       "link": "https://www.rnz.co.nz/news/science-and-technology/3094033/behind-the-nz-developed-software-that-cracked-an-unsolved-ted-bundy-murder",
       "image": "https://media.rnztools.nz/rnz/image/upload/s--2URM1F6n--/t_tohu-badge-facebook/f_auto/q_auto/4OR7ELK_gallery_image_29248"
     },
@@ -458,15 +476,6 @@
       "ts": 1796681357000,
       "link": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
       "image": "https://blogs.nvidia.com/wp-content/uploads/2026/12/agentic-ai-social-neurips-corp-blog-1920x1080-6014689-1.jpg"
-    },
-    {
-      "source": "RNZ World",
-      "cat": "geo",
-      "title": "The Taylor Swift pregnancy discourse is finally here",
-      "summary": "Is Taylor Swift pregnant? Mind your own business.",
-      "ts": 1796681250000,
-      "link": "https://www.rnz.co.nz/life/relationships/family/the-taylor-swift-pregnancy-discourse-is-finally-here",
-      "image": "https://media.rnztools.nz/rnz/image/upload/s--vwQzPRHW--/t_tohu-badge-facebook/f_auto/q_auto/4JDY77T_AFP__20261202__D9B99UN__v1__HighRes__TheHollywoodReporterSAnnualWomenInEntertainment_jpg"
     },
     {
       "source": "Ars Technica",
@@ -629,15 +638,6 @@
       "ts": 1796299200000,
       "link": "https://openai.com/index/how-we-measure-alignment",
       "image": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill"
-    },
-    {
-      "source": "OpenAI",
-      "cat": "ai",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "ts": 1796284800000,
-      "link": "https://openai.com/business/customer-stories/pillsbury",
-      "image": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill"
     },
     {
       "source": "Hugging Face",
